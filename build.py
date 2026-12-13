@@ -2,9 +2,15 @@
 To add another family member later: copy nick.json to their name, edit it,
 and run: python3 build.py nick.json index.html"""
 import json, re, sys, html
-src = sys.argv[1] if len(sys.argv) > 1 else 'nick.json'
-out = sys.argv[2] if len(sys.argv) > 2 else 'index.html'
+args = [a for a in sys.argv[1:] if not a.startswith('--')]
+TEST = '--test' in sys.argv  # test copy: lives in /test/, demo marks if no script URL yet
+src = args[0] if len(args) > 0 else 'nick.json'
+out = args[1] if len(args) > 1 else 'index.html'
 D = json.load(open(src))
+MARKS = (D.get('marks_url') or '').strip()  # Apps Script web app URL for bought marks
+MARKS_ON = bool(MARKS) or TEST
+pre = '../' if TEST else ''
+gid = lambda x: re.sub('[^a-z0-9]+', '-', (x['brand'] + ' ' + x['name']).lower()).strip('-')[:80]
 e = lambda s: html.escape(s, quote=True)
 def num(p):
     m = re.search(r'[\d,]+(?:\.\d+)?', p or '')
@@ -23,6 +29,7 @@ for s in D['sections']:
     for x in items:
         v = num(x['price'])
         img = x.get('img') or ''
+        if img.startswith('img/'): img = pre + img
         tile = f'<div class="tile">{e(x["brand"])}</div>'
         if img:
             pic = f'<img src="{e(img)}" alt="{e(x["name"])}" loading="lazy" referrerpolicy="no-referrer" onerror="this.outerHTML=this.nextElementSibling.outerHTML">' \
@@ -36,11 +43,74 @@ for s in D['sections']:
         else:
             price = f'<div class="price">{e(x["price"])}</div>'
         flag = '<span class="tag">CHECK PRICE</span>' if x.get('check') and x['price'] != 'Check site' else ''
-        cards.append(f'''<a class="card" data-band="{band(v)}" href="{e(x["url"])}" target="_blank" rel="noopener">
+        cards.append(f'''<a class="card" data-id="{gid(x)}" data-band="{band(v)}" href="{e(x["url"])}" target="_blank" rel="noopener">
 <div class="imgbox">{pic}</div>
 <div class="body"><div class="brand">{e(x["brand"])}</div><div class="name">{e(x["name"])}{flag}</div>
 <div class="why">{e(x["note"])}</div><div class="row">{price}<span class="buy">View</span></div></div></a>''')
     body.append(f'<section id="{s["id"]}"><h2>{s["title"]} <span class="count">{len(items)}</span></h2><p class="note">{e(html.unescape(s["blurb"]))}</p><div class="grid">{"".join(cards)}</div></section>')
+
+MARKS_JS = r'''<script>
+(function(){
+ var URL_ = __URL__, LS = window.localStorage, q = location.search;
+ // Nick's own phone: open the page once with ?nick to hide marks there (?family shows them again)
+ try { if (/[?&]nick\b/.test(q)) LS.setItem('giftHideMarks','1'); if (/[?&]family\b/.test(q)) LS.removeItem('giftHideMarks'); } catch(e) {}
+ if (LS && LS.getItem('giftHideMarks')) return;
+ document.body.classList.add('marks-on');
+ function codes(){ try { return JSON.parse(LS.getItem('giftCodes') || '{}'); } catch(e) { return {}; } }
+ function saveCodes(c){ try { LS.setItem('giftCodes', JSON.stringify(c)); } catch(e) {} }
+ function newCode(){ var a = new Uint8Array(16); crypto.getRandomValues(a); return Array.from(a, function(b){ return ('0'+b.toString(16)).slice(-2); }).join(''); }
+ function api(action, item, code){
+  if (!URL_) { // demo mode for the test copy
+   var t = JSON.parse(LS.getItem('giftDemo') || '[]');
+   if (action === 'mark' && t.indexOf(item) < 0) t.push(item);
+   if (action === 'undo') t = t.filter(function(x){ return x !== item; });
+   LS.setItem('giftDemo', JSON.stringify(t));
+   return Promise.resolve({ ok: true, mine: action === 'mark', taken: t });
+  }
+  var u = URL_ + '?action=' + action + (item ? '&item=' + encodeURIComponent(item) + '&code=' + code : '') + '&t=' + Date.now();
+  return fetch(u).then(function(r){ return r.json(); });
+ }
+ var cards = Array.prototype.slice.call(document.querySelectorAll('.card[data-id]'));
+ cards.forEach(function(c){
+  var b = document.createElement('button'); b.className = 'mark'; b.type = 'button'; b.textContent = 'Mark as bought';
+  c.querySelector('.body').appendChild(b);
+  b.addEventListener('click', function(ev){ ev.preventDefault(); ev.stopPropagation(); tap(c, b); });
+ });
+ function paint(taken){
+  var mine = codes();
+  cards.forEach(function(c){
+   var id = c.dataset.id, t = taken.indexOf(id) >= 0, b = c.querySelector('.mark');
+   c.classList.toggle('taken', t);
+   b.dataset.state = t ? (mine[id] ? 'mine' : 'taken') : 'open';
+   b.textContent = t ? (mine[id] ? 'You marked this. Undo' : 'Someone’s getting this') : 'Mark as bought';
+   b.disabled = t && !mine[id];
+  });
+ }
+ function load(){ api('list').then(function(r){ if (r && r.taken) paint(r.taken); }).catch(function(){}); }
+ function tap(c, b){
+  var id = c.dataset.id, name = c.querySelector('.name').childNodes[0].textContent, mine = codes();
+  if (b.dataset.state === 'mine') {
+   if (!confirm('Undo your mark on “' + name + '”? Everyone will see it as open again.')) return;
+   b.disabled = true;
+   api('undo', id, mine[id]).then(function(r){
+    if (r.ok) { delete mine[id]; saveCodes(mine); } else alert('That didn’t work. Try again in a moment.');
+    if (r.taken) paint(r.taken); else load();
+   }).catch(function(){ alert('That didn’t save. Check your connection and try again.'); load(); });
+   return;
+  }
+  if (!confirm('Mark “' + name + '” as bought? Everyone will see it’s taken. Only this phone can undo it.')) return;
+  var code = newCode(); b.disabled = true; b.textContent = 'Saving…';
+  api('mark', id, code).then(function(r){
+   if (r.ok && r.mine) { mine[id] = code; saveCodes(mine); }
+   else if (r.taken_already) alert('Someone just marked this one as bought, so it’s taken.');
+   else alert('That didn’t save. Try again in a moment.');
+   if (r.taken) paint(r.taken); else load();
+  }).catch(function(){ alert('That didn’t save. Check your connection and try again.'); load(); });
+ }
+ load();
+ document.addEventListener('visibilitychange', function(){ if (!document.hidden) load(); });
+})();
+</script>'''
 
 page = f'''<!DOCTYPE html>
 <html lang="en">
@@ -86,6 +156,16 @@ p.note{{color:#9a9aa3;font-size:14px;line-height:1.45;margin-bottom:14px}}
 .tag{{display:inline-block;font-size:10.5px;font-weight:700;color:#ffb224;border:1px solid #4d3a08;background:#2a2003;padding:1px 7px;border-radius:999px;margin-left:6px;vertical-align:2px}}
 .hide{{display:none!important}}
 section.empty{{display:none}}
+.imgbox{{position:relative}}
+.mark{{margin-top:8px;width:100%;padding:8px 10px;border-radius:10px;border:1px solid #3a3a42;background:#1f1f24;color:#e8e8ec;font:inherit;font-size:13px;font-weight:650;cursor:pointer}}
+.mark:disabled{{opacity:.6}}
+.taken .imgbox img,.taken .imgbox .tile,.taken .brand,.taken .name,.taken .why,.taken .price{{opacity:.38}}
+.taken .imgbox::after{{content:"Taken";position:absolute;top:10px;left:10px;background:#e5484d;color:#fff;font-size:12px;font-weight:800;letter-spacing:.4px;padding:4px 10px;border-radius:999px}}
+.taken .buy{{background:#2a2a30;color:#8a8a93}}
+.taken .mark{{background:transparent;border-color:#2c2c31;color:#9a9aa3}}
+.marknote{{display:none;margin-top:12px;color:#b9b9c0;font-size:13.5px;line-height:1.5}}
+.marks-on .marknote{{display:block}}
+.testbar{{background:#2a2003;border:1px solid #4d3a08;color:#ffb224;font-size:13px;padding:8px 12px;border-radius:10px;margin-bottom:12px;text-align:center}}
 footer{{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-height:1.6}}
 @media (max-width:520px){{
  header h1{{font-size:28px}}
@@ -99,10 +179,12 @@ footer{{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-heig
 </head>
 <body>
 <div class="wrap">
+{'<div class="testbar">Test copy of the page. ' + ('Bought marks save to the shared Sheet.' if MARKS else 'Demo mode: marks only save on this phone until the Google script is set up.') + '</div>' if TEST else ''}
 <header>
 <h1>{e(D["title"])} <span class="tree">🎄</span></h1>
 <p class="sub">{total} ideas, sorted by category and cheapest first. Tap any card to go straight to the product, then pick the size shown.</p>
 <div class="sizes">{e(D["sizes"])}</div>
+<p class="marknote">Buying something? Tap “Mark as bought” on it so nobody doubles up. Taken gifts turn grey for everyone.</p>
 </header>
 <div class="bar">
 <nav class="jump">{"".join(nav)}</nav>
@@ -119,6 +201,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{{
  document.querySelectorAll('section').forEach(s=>s.classList.toggle('empty',!s.querySelector('.card:not(.hide)')));
 }});
 </script>
+{MARKS_JS.replace('__URL__', json.dumps(MARKS)) if MARKS_ON else ''}
 </body>
 </html>
 '''
