@@ -145,6 +145,7 @@
    };
    box.appendChild(wrap);
   });
+  paint(lastTaken);
   if (window.giftReveal) window.giftReveal();
  }
  var add = document.getElementById('addme');
