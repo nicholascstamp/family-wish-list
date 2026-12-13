@@ -43,74 +43,19 @@ for s in D['sections']:
         else:
             price = f'<div class="price">{e(x["price"])}</div>'
         flag = '<span class="tag">CHECK PRICE</span>' if x.get('check') and x['price'] != 'Check site' else ''
-        cards.append(f'''<a class="card" data-id="{gid(x)}" data-band="{band(v)}" href="{e(x["url"])}" target="_blank" rel="noopener">
+        cards.append(f'''<a class="card fade" data-id="{gid(x)}" data-band="{band(v)}" href="{e(x["url"])}" target="_blank" rel="noopener">
 <div class="imgbox">{pic}</div>
 <div class="body"><div class="brand">{e(x["brand"])}</div><div class="name">{e(x["name"])}{flag}</div>
 <div class="why">{e(x["note"])}</div><div class="row">{price}<span class="buy">View</span></div></div></a>''')
     body.append(f'<section id="{s["id"]}"><h2>{s["title"]} <span class="count">{len(items)}</span></h2><p class="note">{e(html.unescape(s["blurb"]))}</p><div class="grid">{"".join(cards)}</div></section>')
 
-MARKS_JS = r'''<script>
-(function(){
- var URL_ = __URL__, LS = window.localStorage, q = location.search;
- // Nick's own phone: open the page once with ?nick to hide marks there (?family shows them again)
- try { if (/[?&]nick\b/.test(q)) LS.setItem('giftHideMarks','1'); if (/[?&]family\b/.test(q)) LS.removeItem('giftHideMarks'); } catch(e) {}
- if (LS && LS.getItem('giftHideMarks')) return;
- document.body.classList.add('marks-on');
- function codes(){ try { return JSON.parse(LS.getItem('giftCodes') || '{}'); } catch(e) { return {}; } }
- function saveCodes(c){ try { LS.setItem('giftCodes', JSON.stringify(c)); } catch(e) {} }
- function newCode(){ var a = new Uint8Array(16); crypto.getRandomValues(a); return Array.from(a, function(b){ return ('0'+b.toString(16)).slice(-2); }).join(''); }
- function api(action, item, code){
-  if (!URL_) { // demo mode for the test copy
-   var t = JSON.parse(LS.getItem('giftDemo') || '[]');
-   if (action === 'mark' && t.indexOf(item) < 0) t.push(item);
-   if (action === 'undo') t = t.filter(function(x){ return x !== item; });
-   LS.setItem('giftDemo', JSON.stringify(t));
-   return Promise.resolve({ ok: true, mine: action === 'mark', taken: t });
-  }
-  var u = URL_ + '?action=' + action + (item ? '&item=' + encodeURIComponent(item) + '&code=' + code : '') + '&t=' + Date.now();
-  return fetch(u).then(function(r){ return r.json(); });
- }
- var cards = Array.prototype.slice.call(document.querySelectorAll('.card[data-id]'));
- cards.forEach(function(c){
-  var b = document.createElement('button'); b.className = 'mark'; b.type = 'button'; b.textContent = 'Mark as bought';
-  c.querySelector('.body').appendChild(b);
-  b.addEventListener('click', function(ev){ ev.preventDefault(); ev.stopPropagation(); tap(c, b); });
- });
- function paint(taken){
-  var mine = codes();
-  cards.forEach(function(c){
-   var id = c.dataset.id, t = taken.indexOf(id) >= 0, b = c.querySelector('.mark');
-   c.classList.toggle('taken', t);
-   b.dataset.state = t ? (mine[id] ? 'mine' : 'taken') : 'open';
-   b.textContent = t ? (mine[id] ? 'You marked this. Undo' : 'Someone’s getting this') : 'Mark as bought';
-   b.disabled = t && !mine[id];
-  });
- }
- function load(){ api('list').then(function(r){ if (r && r.taken) paint(r.taken); }).catch(function(){}); }
- function tap(c, b){
-  var id = c.dataset.id, name = c.querySelector('.name').childNodes[0].textContent, mine = codes();
-  if (b.dataset.state === 'mine') {
-   if (!confirm('Undo your mark on “' + name + '”? Everyone will see it as open again.')) return;
-   b.disabled = true;
-   api('undo', id, mine[id]).then(function(r){
-    if (r.ok) { delete mine[id]; saveCodes(mine); } else alert('That didn’t work. Try again in a moment.');
-    if (r.taken) paint(r.taken); else load();
-   }).catch(function(){ alert('That didn’t save. Check your connection and try again.'); load(); });
-   return;
-  }
-  if (!confirm('Mark “' + name + '” as bought? Everyone will see it’s taken. Only this phone can undo it.')) return;
-  var code = newCode(); b.disabled = true; b.textContent = 'Saving…';
-  api('mark', id, code).then(function(r){
-   if (r.ok && r.mine) { mine[id] = code; saveCodes(mine); }
-   else if (r.taken_already) alert('Someone just marked this one as bought, so it’s taken.');
-   else alert('That didn’t save. Try again in a moment.');
-   if (r.taken) paint(r.taken); else load();
-  }).catch(function(){ alert('That didn’t save. Check your connection and try again.'); load(); });
- }
- load();
- document.addEventListener('visibilitychange', function(){ if (!document.hidden) load(); });
-})();
-</script>'''
+import os
+MARKS_JS = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'marks.js')).read()
+
+FAMILY = ('<section id="family"><h2>Everyone else’s lists</h2><p class="note">Add your own list so family can shop for you too. Your PIN is the only way to change it, '
+          'and your own list never shows you what’s been bought.</p><div id="people"></div>'
+          '<button id="addme" class="mark addme" type="button">Add my list</button></section>') if MARKS_ON else ''
+if MARKS_ON: nav.append('<a href="#family">Family lists</a>')
 
 page = f'''<!DOCTYPE html>
 <html lang="en">
@@ -165,6 +110,26 @@ section.empty{{display:none}}
 .taken .mark{{background:transparent;border-color:#2c2c31;color:#9a9aa3}}
 .marknote{{display:none;margin-top:12px;color:#b9b9c0;font-size:13.5px;line-height:1.5}}
 .marks-on .marknote{{display:block}}
+.fade{{opacity:0;transform:translateY(14px);transition:opacity .45s ease,transform .45s ease}}
+.fade.in{{opacity:1;transform:none}}
+.card{{transition:transform .18s ease,border-color .18s ease,box-shadow .18s ease}}
+.card:hover{{transform:translateY(-3px);box-shadow:0 8px 24px rgba(0,0,0,.35)}}
+.card.pop{{animation:pop .45s ease}}
+@keyframes pop{{0%{{transform:scale(1)}}40%{{transform:scale(1.04)}}100%{{transform:scale(1)}}}}
+.taken .imgbox::after{{animation:tagin .3s ease}}
+@keyframes tagin{{from{{opacity:0;transform:scale(.7)}}to{{opacity:1;transform:none}}}}
+@media (prefers-reduced-motion:reduce){{.fade{{opacity:1;transform:none;transition:none}}.card,.card.pop,.taken .imgbox::after{{transition:none;animation:none}}}}
+.person{{margin:18px 0 8px}}
+.phead{{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}}
+.phead h3{{font-size:18px;font-weight:750}}
+.ghost{{background:transparent;border:1px solid #3a3a42;color:#d8d8de;border-radius:999px;padding:5px 12px;font:inherit;font-size:12.5px;font-weight:650;cursor:pointer}}
+.pcard .name{{font-size:14.5px}}
+.pcard .row{{justify-content:flex-start}}
+a.buy{{text-decoration:none}}
+.addform{{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}}
+.addform input{{flex:1 1 180px;min-width:0;padding:9px 11px;border-radius:10px;border:1px solid #3a3a42;background:#121215;color:#f2f2f4;font:inherit;font-size:16px}}
+.addform .mark{{flex:1 1 140px;margin-top:0}}
+.addme{{max-width:260px;margin-top:16px}}
 .testbar{{background:#2a2003;border:1px solid #4d3a08;color:#ffb224;font-size:13px;padding:8px 12px;border-radius:10px;margin-bottom:12px;text-align:center}}
 footer{{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-height:1.6}}
 @media (max-width:520px){{
@@ -191,15 +156,21 @@ footer{{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-heig
 <div class="filters"><span>Price</span><button class="on" data-f="all">All</button><button data-f="low">Under $50</button><button data-f="mid">$50 to $150</button><button data-f="high">Over $150</button></div>
 </div>
 {"".join(body)}
+{FAMILY}
 <footer>Prices were checked on each store’s site on December 8 and 9, 2026 and can change. “Check site” means the store wouldn’t show me a price I could trust.<br>Chrome Hearts eyewear or jewelry is always a yes too, it just moves through resale, so ask me first on that one.<br>Merry Christmas 🎄</footer>
 </div>
 <script>
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{{
  document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
  const f=b.dataset.f;
- document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.band!==f));
- document.querySelectorAll('section').forEach(s=>s.classList.toggle('empty',!s.querySelector('.card:not(.hide)')));
+ document.querySelectorAll('.card:not(.pcard)').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.band!==f));
+ document.querySelectorAll('section:not(#family)').forEach(s=>s.classList.toggle('empty',!s.querySelector('.card:not(.hide)')));
 }});
+(function(){{
+ var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){{ es.forEach(function(x){{ if (x.isIntersecting) {{ x.target.classList.add('in'); io.unobserve(x.target); }} }}); }}, {{ rootMargin: '0px 0px -30px 0px' }}) : null;
+ window.giftReveal = function(){{ document.querySelectorAll('.fade:not(.in)').forEach(function(n){{ if (io) io.observe(n); else n.classList.add('in'); }}); }};
+ window.giftReveal();
+}})();
 </script>
 {MARKS_JS.replace('__URL__', json.dumps(MARKS)) if MARKS_ON else ''}
 </body>
