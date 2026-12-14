@@ -9,130 +9,94 @@
    "blurb": "Everything here is MagSafe, so it snaps onto the Duo’s case. Black or matte black is always the pick. For cases, only something as thin as my PITAKA or thinner.",
    "items": [
     {
-     "brand": "PITAKA",
-     "name": "MagEZ Grip 3, Grey Twill",
-     "price": "$22",
-     "url": "https://ayoubcomputers.com/pitaka-magez-grip-3-grey-twill-mgb2402/",
-     "img": "img/pitaka-grip.jpg",
-     "note": "Snap-on MagSafe ring grip that rotates 360°. Flat enough to stay on all day.",
-     "check": false
-    },
-    {
-     "brand": "PopSockets",
-     "name": "MagSafe PopGrip, Black",
-     "price": "$30.00",
-     "url": "https://popsockets.com/en-us/p/black-%E2%80%94-popgrip-for-magsafe/806828.html",
-     "img": "https://www.popsockets.com/dw/image/v2/BFSM_PRD/on/demandware.static/-/Sites-popsockets-master-catalog/default/dwc3dbcd3e/images/hi-res/PopGrip-MagSafe_Black_02_34.png?sw=800&sh=800",
-     "note": "PopSockets says this one works with any MagSafe case, iPhone Duo included.",
-     "check": false
-    },
-    {
-     "brand": "PopSockets",
-     "name": "MagSafe Low-Pro Grip & Stand, Black (2.6 mm)",
-     "price": "$40.00",
-     "url": "https://www.popsockets.com/en-us/p/magsafe/low-pro-grips-master/low-pro-grips-master.html",
-     "img": "https://aicdn.speedsize.com/84e766a0-00b9-47e1-8ee2-d7c1d3a9f9e3/www.popsockets.com/dw/image/v2/BFSM_PRD/on/demandware.static/-/Sites-popsockets-master-catalog/default/dwa9dcb1a5/images/hi-res/black_low-pro_grip_1.png?sw=800&sh=800",
-     "note": "The thinnest PopSockets grip at 2.6 mm, doubles as a stand.",
-     "check": false
-    },
-    {
-     "brand": "PopSockets",
-     "name": "MagSafe PopWallet+, Black",
-     "price": "$40.00",
-     "url": "https://popsockets.com/en-us/p/black-%E2%80%94-popwallet--for-magsafe/806922.html",
-     "img": "https://aicdn.speedsize.com/84e766a0-00b9-47e1-8ee2-d7c1d3a9f9e3/www.popsockets.com/dw/image/v2/BFSM_PRD/on/demandware.static/-/Sites-popsockets-master-catalog/default/dwac627a24/images/hi-res/PW+_MagSafe_Black_02_34.png?sw=800&sh=800",
-     "note": "Grip and wallet in one, holds up to 3 cards.",
-     "check": false
-    },
-    {
-     "brand": "PopSockets",
-     "name": "MagSafe Kick-Out Grip & Stand, Aluminum Radial Black",
-     "price": "$40.00",
-     "url": "https://www.popsockets.com/en/p/aluminum-radial-black-%E2%80%94-magsafe-kick-out-grip-and-stand/807693.html?cgid=root",
-     "img": "https://aicdn.speedsize.com/84e766a0-00b9-47e1-8ee2-d7c1d3a9f9e3/www.popsockets.com/dw/image/v2/BFSM_PRD/on/demandware.static/-/Sites-popsockets-master-catalog/default/dw926688ad/images/hi-res/MagSafe_KickOut_Black-Aluminum-Radial_02_34-.png?sw=800&sh=800",
-     "note": "Brushed black aluminum grip with a kickstand for watching on the desk.",
-     "check": false
-    },
-    {
-     "brand": "Scosche",
-     "name": "MagicMount MS 5-in-1 Car Mount",
-     "price": "$24.99",
-     "url": "https://scosche.com/products/sms1odvr-1-magsafe-compatible-5in1-magnetic-phone-mount-for-dash-vent-display",
-     "img": "img/scosche.jpg",
-     "note": "Works over a PopSocket grip, so nothing has to come off the phone. Dash, vent or display.",
-     "check": false
-    },
-    {
-     "brand": "Anker",
-     "name": "MagGo Power Bank 5K, Slim, Black",
-     "price": "$54.99",
-     "url": "https://www.dell.com/en-us/shop/portable-charging-devices/apd/ad584736/pc-accessories",
-     "img": "img/anker.jpg",
-     "note": "Slim magnetic battery that snaps to the back of the phone.",
-     "check": false
-    },
-    {
-     "brand": "Nomad",
-     "name": "Mag Leather Back for iPhone Duo, Black (Horween, MagSafe)",
-     "price": "$59.00",
-     "url": "https://nomadgoods.com/products/magnetic-leather-back-iphone-duo-black-horween-magsafe",
-     "img": "https://cdn.shopify.com/s/files/1/0384/6721/files/856504017675_A_LOGO_PHONE.jpg?v=1788722043&width=1280&height=630",
-     "note": "Horween leather back made for the Duo. Nomad says it ships by Dec 28, so it may land after Christmas.",
-     "check": false
-    },
-    {
-     "brand": "Anson Calder",
-     "name": "MagSafe Card Wallet, French Calfskin Black",
-     "price": "$80",
-     "url": "https://ansoncalder.com/products/mag-safe-card-wallet",
-     "img": "img/wallet.jpg",
-     "note": "Full-grain leather, holds up to 4 cards, shielded so cards stay safe.",
-     "check": false
-    },
-    {
-     "brand": "Twelve South",
-     "name": "HiRise 3 Deluxe MagSafe Stand",
-     "price": "$99.99",
-     "url": "https://www.twelvesouth.com/products/hirise-3-deluxe",
-     "img": "img/hirise.jpg",
-     "note": "Charges the phone, watch and AirPods together. Official 15W MagSafe.",
-     "check": false
-    },
-    {
-     "brand": "Arc",
-     "name": "Arc Pulse for iPhone Duo",
-     "price": "Coming soon",
-     "url": "https://arc.cc/pages/arc-pulse-for-iphone-duo",
+     "brand": "Ridge",
+     "name": "Wallet for MagSafe, Carbon Fiber 3K, Cash Strap",
+     "note": "The only wallet I’d use. Snaps onto the back of the phone.",
      "img": "",
-     "note": "My top pick for a case once it comes out. A thin metal bumper, about as low profile as my current case. Not on sale yet, so sign up on Arc’s page to get told when it drops.",
-     "check": false
+     "url": "",
+     "price": "$175",
+     "check": false,
+     "muse": "Ridge Wallet For MagSafe — Carbon Fiber 3k, Cash Strap"
     },
     {
-     "brand": "Apple",
-     "name": "MagSafe Charger (1 m)",
-     "price": "$39.00",
-     "url": "https://www.apple.com/shop/product/mgd74ll/a/magsafe-charger-1-m",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MGD74?wid=1144&hei=1144&fmt=jpeg&qlt=90&.v=NTJadGxVMTVIZzE3TUFTdkZDTWhCd2tuVHYzMERCZURia3c5SzJFOTlPZ3hwd2F1dWM5TE1maUVxSVV1anZjQXdYczhRdkV0elVtZUJkWHRSQU9iaHc",
-     "note": "Apple’s own MagSafe puck, listed for the iPhone Duo. Up to 25W with Apple’s 30W USB-C adapter, which is sold separately.",
-     "check": false
+     "brand": "Ridge",
+     "name": "Tracker Card, Matte Black",
+     "note": "Card-thin tracker that works with Apple Find My. Slides into the Ridge wallet.",
+     "img": "",
+     "url": "",
+     "price": "$45",
+     "check": false,
+     "muse": "Ridge Tracker Card — Matte Black"
+    },
+    {
+     "brand": "ESR",
+     "name": "OmniLock Magnetic Car Charger 25W CryoBoost, Air Vent",
+     "note": "Clamps to the car vent and charges the phone fast while it holds it.",
+     "img": "",
+     "url": "",
+     "price": "$62.99",
+     "check": false,
+     "muse": "ESR OmniLock Magnetic Car Charger 25W CryoBoost, Air Vent"
     },
     {
      "brand": "Apple",
      "name": "MagSafe Charger (2 m)",
-     "price": "$49.00",
-     "url": "https://www.apple.com/shop/product/mgdm4ll/a/magsafe-charger-2-m",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MGDM4?wid=1144&hei=1144&fmt=jpeg&qlt=90&.v=L3YxdXEvY0RBQ2p0ZS8xVEFja3Fkd2tuVHYzMERCZURia3c5SzJFOTlPZ3hwd2F1dWM5TE1maUVxSVV1anZjQWxvZ0FJMTk1ZlhKOHhUeHpuM3B3NVE",
      "note": "Same Apple charger with a longer cable, good for the nightstand or the couch.",
-     "check": false
+     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MGDM4?wid=1144&hei=1144&fmt=jpeg&qlt=90&.v=L3YxdXEvY0RBQ2p0ZS8xVEFja3Fkd2tuVHYzMERCZURia3c5SzJFOTlPZ3hwd2F1dWM5TE1maUVxSVV1anZjQWxvZ0FJMTk1ZlhKOHhUeHpuM3B3NVE",
+     "url": "https://www.apple.com/shop/product/mgdm4ll/a/magsafe-charger-2-m",
+     "price": "$49",
+     "check": false,
+     "muse": "Apple MagSafe Charger 2m"
     },
     {
-     "brand": "Belkin (sold by Apple)",
-     "name": "BoostCharge Slim Magnetic Power Bank 5K with Stand (pick Black)",
-     "price": "$49.95",
-     "url": "https://www.apple.com/shop/product/hsnw2zm/a/belkin-boostcharge-slim-magnetic-power-bank-5k-with-stand",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HSNW2?wid=1144&hei=1144&fmt=jpeg&qlt=90&.v=YmVydTdrd0Q4MlJkbXVwa0o2S0lId2tuVHYzMERCZURia3c5SzJFOTlPalhRN0tCbXJwUHFlUUk2SThxazJoRWltR2lUR0pQTVE5c0xrelo4WWo3ZHc",
-     "note": "The power bank Apple’s own store lists for the iPhone Duo, with a fold-out stand. The photo shows pink; choose Black. Apple’s MagSafe Battery only fits the iPhone Air, so this is the pick.",
-     "check": false
+     "brand": "Anker",
+     "name": "MagGo Power Bank 5K, Slim, Black",
+     "note": "Slim magnetic battery that snaps to the back of the phone.",
+     "img": "img/anker.jpg",
+     "url": "https://www.dell.com/en-us/shop/portable-charging-devices/apd/ad584736/pc-accessories",
+     "price": "$44.99",
+     "check": false,
+     "muse": "Anker MagGo/Nano Power Bank 5K Slim — Black"
+    },
+    {
+     "brand": "Arc",
+     "name": "Arc Pulse for iPhone Duo",
+     "note": "My top pick for a case once it comes out. A thin metal bumper, about as low profile as my current case. Not on sale yet, so sign up on Arc’s page to get told when it drops.",
+     "img": "",
+     "url": "https://arc.cc/pages/arc-pulse-for-iphone-duo",
+     "price": "Coming soon",
+     "check": false,
+     "muse": "Arc Pulse for iPhone Duo"
+    },
+    {
+     "brand": "Latercase",
+     "name": "iPhone Duo MagLock Case, Classic Black or Ember",
+     "note": "Paper-thin MagSafe case, as thin as my PITAKA. Ember was sold out on Dec 13.",
+     "img": "",
+     "url": "https://latercase.com/products/iphone-duo-maglock-case?variant=45665674166358",
+     "price": "$79",
+     "check": false,
+     "muse": "Latercase iPhone Duo MagLock Case — Classic Black / Ember"
+    },
+    {
+     "brand": "Belkin",
+     "name": "UltraCharge Pro 3-in-1 Qi2.2 25W Dock, Charcoal",
+     "note": "One stand for phone, Watch and AirPods on the nightstand.",
+     "img": "",
+     "url": "https://www.bestbuy.com/product/belkin-ultracharge-pro-3-in-1-qi2-2-25w-magnetic-wireless-charging-dock-for-iphone-apple-watch-and-airpods-psu-included-charcoal/JX53294JWZ",
+     "price": "$129.99",
+     "check": false,
+     "muse": "Belkin UltraCharge Pro 3-in-1 Qi2.2 25W Dock — Charcoal"
+    },
+    {
+     "brand": "Apple",
+     "name": "Apple Pencil (USB-C)",
+     "note": "The only Apple Pencil that works with the iPhone Duo.",
+     "img": "",
+     "url": "",
+     "price": "$79",
+     "check": false,
+     "muse": "Apple Pencil (USB-C) for iPhone Duo"
     }
    ]
   },
@@ -143,102 +107,113 @@
    "items": [
     {
      "brand": "dbrand",
-     "name": "MacBook Pro 16\" (2023, M3) Skin, Teardown",
-     "price": "$27.15",
-     "url": "https://dbrand.com/shop/skins/apple-macbook-pro-16-2023-m3-skins",
-     "img": "",
-     "note": "See-through teardown look for the 16-inch MacBook Pro. dbrand lists it as the 2023 16-inch, which is my model.",
-     "check": false
-    },
-    {
-     "brand": "dbrand",
      "name": "MacBook Air 13\" (2026, M5) Skin, Matte Black",
-     "price": "$25.45",
-     "url": "https://dbrand.com/shop/skins/apple-macbook-air-13-2026-m5-skins",
-     "img": "",
      "note": "Stealth matte black wrap for the 13-inch M5 MacBook Air.",
-     "check": false
+     "img": "",
+     "url": "https://dbrand.com/shop/skins/apple-macbook-air-13-2026-m5-skins",
+     "price": "$25.45",
+     "check": false,
+     "muse": "dbrand MacBook Air 13 M5 skin — Matte Black"
     },
     {
      "brand": "dbrand",
-     "name": "iPad Pro 13\" (M4) Skin, Dark Circuit",
-     "price": "$30.55",
-     "url": "https://dbrand.com/shop/skins/ipad-pro-13-m4-skins",
+     "name": "MacBook Pro 16\" (2023, M3) Skin, Teardown",
+     "note": "See-through teardown look for the 16-inch MacBook Pro. dbrand lists it as the 2023 16-inch, which is my model.",
      "img": "",
-     "note": "Black circuit-board skin for the 13-inch iPad Pro (M4). Pick the 13-inch.",
-     "check": false
-    },
-    {
-     "brand": "dbrand",
-     "name": "Magic Keyboard for iPad Pro 13\" (M4) Skin, Real Black Leather",
-     "price": "$34.95",
-     "url": "https://dbrand.com/shop/skins/magic-keyboard-for-ipad-pro-13-m4-skins",
-     "img": "",
-     "note": "Real leather wrap for the iPad Magic Keyboard, matches the iPad skin.",
-     "check": false
+     "url": "https://dbrand.com/shop/skins/apple-macbook-pro-16-2023-m3-skins",
+     "price": "$27.15",
+     "check": false,
+     "muse": "dbrand MacBook Pro 16 M3 skin — Teardown"
     },
     {
      "brand": "Anker",
      "name": "Anker Nano Charger (100W) with USB-C Cable",
-     "price": "$35.99",
-     "url": "https://anker.com/products/b2679-nano-100w-usb-c-charger",
-     "img": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/B2679111_Rich_image_TD01_US_V1_cfb0c61b-8585-46ea-bef1-a6113e1e41a9.png?v=1747910579",
      "note": "Tiny 100W brick that charges the MacBook, iPad and phone. Travel essential.",
-     "check": false
-    },
-    {
-     "brand": "CalDigit",
-     "name": "TS5 Thunderbolt 5 Dock (15 ports)",
-     "price": "$399.99",
-     "url": "https://www.caldigit.com/thunderbolt-5-dock-ts5/",
-     "img": "https://www.caldigit.com/wp-content/uploads/2025/03/TS5_front_view-scaled.jpg",
-     "note": "Thunderbolt 5 dock: one cable to the MacBook runs the displays, Ethernet and USB.",
-     "check": false
+     "img": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/B2679111_Rich_image_TD01_US_V1_cfb0c61b-8585-46ea-bef1-a6113e1e41a9.png?v=1747910579",
+     "url": "https://anker.com/products/b2679-nano-100w-usb-c-charger",
+     "price": "$35.99",
+     "check": false,
+     "muse": "Anker Nano 100W charger"
     },
     {
      "brand": "Twelve South",
      "name": "Curve Flex adjustable MacBook stand, Black",
-     "price": "$79.99",
-     "url": "https://www.twelvesouth.com/products/curve-flex",
-     "img": "https://www.twelvesouth.com/cdn/shop/files/curve-flex-black-media-gallery-3_05519fa0-ab55-47cc-bd6c-c495c87c8e06.jpg?v=1792451685&width=1200",
      "note": "Lifts the MacBook to eye level on the desk.",
-     "check": false
+     "img": "https://www.twelvesouth.com/cdn/shop/files/curve-flex-black-media-gallery-3_05519fa0-ab55-47cc-bd6c-c495c87c8e06.jpg?v=1792451685&width=1200",
+     "url": "https://www.apple.com/shop/product/hqgg2zm/a/twelve-south-curve-flex-stand-for-macbook",
+     "price": "$79.99",
+     "check": false,
+     "muse": "Twelve South Curve Flex stand"
     },
     {
-     "brand": "Paperlike",
-     "name": "Paperlike 2.1 Screen Protector, 2-pack, for iPad Pro 12.9-inch (3rd to 6th gen)",
-     "price": "$45.00",
-     "url": "https://nomadgoods.com/products/screen-protector-paperlike-13-inch-2-1-2024",
-     "img": "https://cdn.shopify.com/s/files/1/0384/6721/files/1_fb791e82-b577-4eb3-89c6-3bd567151dec.jpg?v=1710181897&width=1280&height=630",
-     "note": "Paper-feel screen film. This one fits my older 12.9-inch iPad Pro (M1), not the M4.",
-     "check": false
+     "brand": "UPERFECT",
+     "name": "Tri Screen 16-inch QHD laptop monitor, Silver",
+     "note": "Two extra fold-out screens that clip onto the MacBook. Sold as a preorder.",
+     "img": "",
+     "url": "",
+     "price": "$749.99",
+     "check": false,
+     "muse": "UPERFECT Tri Screen 16in QHD — Silver"
     },
     {
      "brand": "Apple",
      "name": "Apple Pencil Pro",
-     "price": "$129.00",
-     "url": "https://www.apple.com/shop/product/mx2d3am/a/apple-pencil-pro",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MX2D3?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1713841707336",
      "note": "Works with the 13-inch iPad Pro (M4) for notes and school.",
-     "check": false
-    },
-    {
-     "brand": "Bellroy",
-     "name": "Laptop Sleeve 16-inch (fits MacBook Pro 16-inch 2019 and later)",
-     "price": "Check site",
-     "url": "https://bellroy.com/products/laptop-sleeve",
-     "img": "https://bellroy-product-images.imgix.net//bellroy_dot_com_gallery_image/USD/DLSA-LST-217/0",
-     "note": "Slim padded sleeve sized for the 16-inch MacBook Pro.",
-     "check": true
+     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MX2D3?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1713841707336",
+     "url": "https://www.apple.com/shop/product/mx2d3am/a/apple-pencil-pro",
+     "price": "$129",
+     "check": false,
+     "muse": "Apple Pencil Pro (iPad Pro M4)"
     },
     {
      "brand": "Apple",
      "name": "Magic Keyboard for iPad Pro 13-inch (M5), US English, Black (also fits iPad Pro 13-inch M4)",
-     "price": "$349.00",
-     "url": "https://www.apple.com/shop/product/mwr53ll/a/magic-keyboard-for-ipad-pro-13-inch-m5-us-english-black",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MWR53?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1760724502841",
      "note": "Turns the iPad Pro into a laptop. Apple lists it as compatible with my 13-inch M4.",
-     "check": false
+     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MWR53?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1760724502841",
+     "url": "https://www.apple.com/shop/product/mwr53ll/a/magic-keyboard-for-ipad-pro-13-inch-m5-us-english-black",
+     "price": "$349",
+     "check": false,
+     "muse": "Apple Magic Keyboard — iPad Pro 13in"
+    },
+    {
+     "brand": "CalDigit",
+     "name": "TS5 Thunderbolt 5 Dock (15 ports)",
+     "note": "Thunderbolt 5 dock: one cable to the MacBook runs the displays, Ethernet and USB.",
+     "img": "https://www.caldigit.com/wp-content/uploads/2025/03/TS5_front_view-scaled.jpg",
+     "url": "https://www.caldigit.com/thunderbolt-5-dock-ts5/",
+     "price": "$399.99",
+     "check": false,
+     "muse": "CalDigit TS5 dock"
+    },
+    {
+     "brand": "Bellroy",
+     "name": "Laptop Sleeve 16-inch (fits MacBook Pro 16-inch 2019 and later)",
+     "note": "Slim padded sleeve sized for the 16-inch MacBook Pro.",
+     "img": "https://bellroy-product-images.imgix.net//bellroy_dot_com_gallery_image/USD/DLSA-LST-217/0",
+     "url": "https://bellroy.com/products/laptop-sleeve?color=black&material=ripstop_recycled&size=16in",
+     "price": "$59",
+     "check": false,
+     "muse": "Bellroy Laptop Sleeve 16in — Black"
+    },
+    {
+     "brand": "Native Union",
+     "name": "W.F.A Sleeve for MacBook 13-inch, Black",
+     "note": "Slim sleeve for the MacBook Air.",
+     "img": "",
+     "url": "https://www.nativeunion.com/products/w-f-a-sleeve-for-macbook-13",
+     "price": "$49.99",
+     "check": false,
+     "muse": "Native Union W.F.A Sleeve MacBook 13in — Black"
+    },
+    {
+     "brand": "Bellroy",
+     "name": "Transit Workpack Pro 28L, Black",
+     "note": "Carries both laptops, the iPad, AirPods Max and chargers.",
+     "img": "",
+     "url": "https://bellroy.com/products/transit-workpack-pro?color=black&material=dura_polyester_recycled&size=28l",
+     "price": "$269",
+     "check": false,
+     "muse": "Bellroy Transit Workpack Pro 28L — Black"
     }
    ]
   },
@@ -248,85 +223,44 @@
    "blurb": "Apple Watch Ultra 2 (49mm) and AirPods Pro 3.",
    "items": [
     {
-     "brand": "dbrand",
-     "name": "AirPods Pro 3 Grip Case, Matte Black",
-     "price": "$19.90",
-     "url": "https://dbrand.com/shop/grip/apple-airpods-pro-3-cases",
+     "brand": "Arc",
+     "name": "Arc Pulse for AirPods Pro 3, Matte Black",
+     "note": "Slim case that matches the Arc phone case.",
      "img": "",
-     "note": "Matte black grip case with a lanyard for the AirPods Pro 3.",
-     "check": false
-    },
-    {
-     "brand": "Nomad",
-     "name": "Modern Leather Case, AirPods Pro 3, Black (Horween leather)",
-     "price": "$45.00",
-     "url": "https://nomadgoods.com/products/modern-leather-case-airpods-pro-3-horween-black",
-     "img": "https://cdn.shopify.com/s/files/1/0384/6721/files/856504011291_A_LOGO.jpg?v=1760991701&width=1280&height=630",
-     "note": "Horween leather case for the AirPods Pro 3 that ages well.",
-     "check": false
-    },
-    {
-     "brand": "Native Union",
-     "name": "Belt Watch Apple Watch charging cable, 4 ft, leather strap (Zebra, Cosmos or Rose)",
-     "price": "$49.99",
-     "url": "https://www.nativeunion.com/products/belt-watch-responsible-packaging",
-     "img": "https://www.nativeunion.com/cdn/shop/products/BELT_Watch_thumbnails-zebra_75b684e4-65b9-44d8-8a20-4ec6c895e0ef.png?v=1672741486",
-     "note": "Apple Watch charger with a leather cable tie, good for travel.",
-     "check": false
+     "url": "https://arc.cc/products/arc-pulse-for-airpods-pro-3",
+     "price": "$59.99",
+     "check": false,
+     "muse": "Arc Pulse for AirPods Pro 3 — Matte Black"
     },
     {
      "brand": "Nomad",
      "name": "Sport Band, Ultra 49mm size (fits 42 to 49mm Apple Watch)",
-     "price": "$69.00",
-     "url": "https://nomadgoods.com/products/sport-band-stone",
-     "img": "https://cdn.shopify.com/s/files/1/0384/6721/files/NOM_WS_APPLE-ULTRA-49MM_2026_SPORT-V2_ROSEWOOD_STD_02_TOPO1.jpg?v=1790958074&width=1280&height=630",
      "note": "Rubber sport band in Ultra-matched hardware. Pick the 49mm (Ultra) size and a dark color.",
-     "check": false
+     "img": "https://cdn.shopify.com/s/files/1/0384/6721/files/NOM_WS_APPLE-ULTRA-49MM_2026_SPORT-V2_ROSEWOOD_STD_02_TOPO1.jpg?v=1790958074&width=1280&height=630",
+     "url": "https://checkout.nomadgoods.com/products/sport-band-46-49mm-carbon-black",
+     "price": "$69",
+     "check": false,
+     "muse": "Nomad Sport Band 46/49mm — Carbon Black"
     },
     {
      "brand": "Apple",
      "name": "49mm Translucent Gray Ocean Band, Natural Titanium Finish (Apple Watch Ultra)",
-     "price": "$99.00",
-     "url": "https://www.apple.com/shop/product/mk7k4am/a/49mm-translucent-gray-ocean-band-natural-titanium-finish",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7K4?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1786749945937",
      "note": "Rugged band for the gym and water. 49mm fits my Ultra 2.",
-     "check": false
-    },
-    {
-     "brand": "Apple",
-     "name": "49mm Dark Umber Trail Loop, S/M, Natural Titanium Finish (Apple Watch Ultra)",
-     "price": "$99.00",
-     "url": "https://www.apple.com/shop/product/mk8j4am/a/49mm-dark-umber-trail-loop-s-m-natural-titanium-finish",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK8J4ref?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1786750049431",
-     "note": "Light everyday band. 49mm fits my Ultra 2.",
-     "check": false
+     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK7K4?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1786749945937",
+     "url": "https://www.apple.com/shop/product/mk7k4am/a/49mm-translucent-gray-ocean-band-natural-titanium-finish",
+     "price": "$99",
+     "check": false,
+     "muse": "Apple Ocean Band 49mm — Translucent Gray"
     },
     {
      "brand": "Apple",
      "name": "AirTag (2nd generation) 4 pack",
-     "price": "$99.00",
-     "url": "https://www.apple.com/shop/buy-airtag/airtag",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airtag-og-202601?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1767659928805",
      "note": "Four AirTags for keys, bag, gym bag and the car.",
-     "check": false
-    },
-    {
-     "brand": "Apple",
-     "name": "49mm Black Titanium Milanese Loop, Small (Apple Watch Ultra)",
-     "price": "$199.00",
-     "url": "https://www.apple.com/shop/product/mk0f4am/a/49mm-black-titanium-milanese-loop-small",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/MK0F4ref?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1786750090048",
-     "note": "The dressy one, black titanium mesh. 49mm, size Small or Medium.",
-     "check": false
-    },
-    {
-     "brand": "Anker",
-     "name": "Anker Prime Wireless Charging Station (3-in-1, MagGo, AirCool, Dock Stand)",
-     "price": "$229.99",
-     "url": "https://www.anker.com/products/a25x7-anker-prime-qi2-wireless-charging-station-25w-3-in-1-stand",
-     "img": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/Group2121236369.png?v=1759127939",
-     "note": "Nightstand charger for phone, AirPods and watch, with a little screen.",
-     "check": false
+     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/airtag-og-202601?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1767659928805",
+     "url": "https://www.apple.com/shop/buy-airtag/airtag",
+     "price": "$99",
+     "check": false,
+     "muse": "Apple AirTag 4-pack"
     }
    ]
   },
@@ -338,119 +272,122 @@
     {
      "brand": "Mount-It!",
      "name": "Clamp-on Under Desk Cable Management Tray, Matte Black (MI-7286BLK, 23.6 in)",
-     "price": "$39.99",
-     "url": "https://www.mount-it.com/products/clamp-on-under-desk-cable-management-tray",
-     "img": "https://www.mount-it.com/cdn/shop/files/clamp-on-under-desk-cable-management-tray-mount-it-mi-7286blk-39948106104987.jpg?crop=center&height=630&v=1763591169&width=1200",
      "note": "Clamps under the desk and hides all the power bricks and cables. No drilling.",
-     "check": false
+     "img": "https://www.mount-it.com/cdn/shop/files/clamp-on-under-desk-cable-management-tray-mount-it-mi-7286blk-39948106104987.jpg?crop=center&height=630&v=1763591169&width=1200",
+     "url": "https://www.mount-it.com/products/clamp-on-under-desk-cable-management-tray",
+     "price": "$39.99",
+     "check": false,
+     "muse": "Under-desk cable tray"
     },
     {
      "brand": "Nanoleaf",
      "name": "Matter Smart Multicolor Lightstrip, 5 m (16.4 ft)",
-     "price": "$39.99",
-     "url": "https://nanoleaf.me/en-us/products/nanoleaf-multicolor-lightstrip?variant=46034918047978",
-     "img": "https://nanoleaf.me/cdn/shop/files/01-multicolor-lightstrip-shop-50-desktop_2x_3f995fb0-bbdc-4ac2-a245-463979d39a6d.jpg?v=1786479826&width=1200",
      "note": "Color light strip for behind the desk, joins Apple Home.",
-     "check": false
-    },
-    {
-     "brand": "Logitech",
-     "name": "MX Master 4 wireless mouse with haptic feedback, Pale Gray",
-     "price": "$119.99",
-     "url": "https://www.logitech.com/en-us/shop/p/mx-master-4.910-007559",
-     "img": "https://resource.logitech.com/c_fill,q_auto,f_auto,dpr_1.0/d_transparent.gif/content/dam/logitech/en/products/mice/mx-master-4/gallery/mx-master-4-graphite-top-angle-gallery-1.png",
-     "note": "The best everyday mouse for work and coding.",
-     "check": false
-    },
-    {
-     "brand": "Elgato",
-     "name": "Stream Deck MK.2 (15-key), Black",
-     "price": "$119.99",
-     "url": "https://elgato.com/en/stream-deck-mk2",
-     "img": "https://images.ctfassets.net/h50kqpe25yx1/7Cwo01eNtXbhr1fsum2248/28c5f862966fa0c48353d3a80ff33c99/Stream-Deck-Social-Graph.jpg",
-     "note": "15 buttons for one-tap switching between the Mac and the PC.",
-     "check": false
-    },
-    {
-     "brand": "Logitech G",
-     "name": "PRO X SUPERLIGHT 2 Wireless Gaming Mouse, Black",
-     "price": "$129.99",
-     "url": "https://www.logitechg.com/en-us/products/gaming-mice/pro-x2-superlight-wireless-mouse.910-006628",
-     "img": "https://resource.logitechg.com/d_transparent.gif/content/dam/gaming/en/products/pro-x-superlight-2-dex/gallery/pro-x-superlight-2-dex-black-gallery-1.png",
-     "note": "Ultralight wireless gaming mouse for the PC build.",
-     "check": false
-    },
-    {
-     "brand": "Keychron",
-     "name": "K2 HE Wireless Magnetic Switch Keyboard, Standard Version, Black or White",
-     "price": "$129.99",
-     "url": "https://www.keychron.com/collections/wireless-keyboard/products/keychron-k2-he-wireless-magnetic-switch-keyboard",
-     "img": "",
-     "note": "Wireless keyboard with magnetic switches, fun to type on.",
-     "check": false
-    },
-    {
-     "brand": "Govee",
-     "name": "Gaming Light Bars Pro (RGBIC)",
-     "price": "$79.99",
-     "url": "https://us.govee.com/products/govee-rgbic-wi-fi-gaming-light-bars-with-smart-controller",
-     "img": "",
-     "note": "Light bars that sit either side of a screen, the classic tech-setup glow.",
-     "check": false
+     "img": "https://nanoleaf.me/cdn/shop/files/01-multicolor-lightstrip-shop-50-desktop_2x_3f995fb0-bbdc-4ac2-a245-463979d39a6d.jpg?v=1786479826&width=1200",
+     "url": "https://nanoleaf.me/en-us/products/nanoleaf-multicolor-lightstrip?variant=46034918047978",
+     "price": "$39.99",
+     "check": false,
+     "muse": "Nanoleaf Matter lightstrip"
     },
     {
      "brand": "Satechi",
      "name": "Mac Mini M6/M5 Pro/M4 Stand & Hub with SSD Enclosure, Silver",
-     "price": "$74.99",
-     "url": "https://satechi.com/products/mac-mini-m4-stand-hub-with-ssd-enclosure",
-     "img": "https://satechi.com/cdn/shop/files/mac-mini-m4-stand-hub-with-ssd-enclosure-hubs-satechi-164401.webp?v=1739308058&width=800",
      "note": "For the Mac mini I want: front ports plus a hidden SSD slot.",
-     "check": false
+     "img": "https://satechi.com/cdn/shop/files/mac-mini-m4-stand-hub-with-ssd-enclosure-hubs-satechi-164401.webp?v=1739308058&width=800",
+     "url": "https://satechi.com/products/mac-mini-m4-stand-hub-with-ssd-enclosure",
+     "price": "$74.99",
+     "check": false,
+     "muse": "Satechi Mac Mini stand/hub"
+    },
+    {
+     "brand": "Apple",
+     "name": "Mac mini (M6), 24GB memory, 512GB",
+     "note": "The desk computer for the new setup. Sale price seen on Dec 13.",
+     "img": "",
+     "url": "https://www.bhphotovideo.com/c/product/1997678-REG/apple_mhqm4ll_a_mac_mini_m6.html",
+     "price": "$1,199",
+     "check": false,
+     "muse": "Mac mini M6 24GB / 512GB"
+    },
+    {
+     "brand": "Govee",
+     "name": "Gaming Light Bars Pro (RGBIC)",
+     "note": "Light bars that sit either side of a screen, the classic tech-setup glow.",
+     "img": "",
+     "url": "https://us.govee.com/products/govee-rgbic-wi-fi-gaming-light-bars-with-smart-controller",
+     "price": "$79.99",
+     "check": false,
+     "muse": "Govee Gaming Light Bars Pro"
     },
     {
      "brand": "Orbitkey",
      "name": "Desk Mat Pro, Large (896 x 423 mm), Black, Stone or Espresso",
-     "price": "$99.90",
-     "url": "https://www.orbitkey.com/collections/all/products/desk-mat",
-     "img": "https://www.orbitkey.com/cdn/shop/files/orbitkey-desk-mat-large-black-7_1200x1200.jpg?v=1753776322",
      "note": "Big black desk mat with a cable channel.",
-     "check": false
+     "img": "https://www.orbitkey.com/cdn/shop/files/orbitkey-desk-mat-large-black-7_1200x1200.jpg?v=1753776322",
+     "url": "https://www.orbitkey.com/products/desk-mat",
+     "price": "$99.90",
+     "check": false,
+     "muse": "Orbitkey Desk Mat Pro Large — Black"
     },
     {
-     "brand": "Philips Hue",
-     "name": "Hue Play light bar double pack, White (requires Hue Bridge)",
-     "price": "$189.99",
-     "url": "https://www.philips-hue.com/en-us/p/hue-white-and-color-ambiance-play-light-bar-double-pack/7820231U7",
-     "img": "https://www.assets.signify.com/is/image/Signify/7820231U7-Carousel-MainProduct-RTP-01",
-     "note": "Two color light bars to backlight the displays. Needs a Hue Bridge, which is sold separately.",
-     "check": false
+     "brand": "Apple",
+     "name": "Magic Trackpad (USB-C), Black",
+     "note": "For the Mac mini desk.",
+     "img": "",
+     "url": "",
+     "price": "$149",
+     "check": false,
+     "muse": "Apple Magic Trackpad USB-C — Black"
     },
     {
-     "brand": "BenQ",
-     "name": "ScreenBar Halo 2 Monitor Light Bar with wireless controller (fits curved monitors 1000R to 1800R)",
-     "price": "Check site",
-     "url": "https://www.benq.com/en-us/lighting/monitor-light/screenbar-halo-2.html",
-     "img": "https://image.benq.com/is/image/benqco/together45-5?$ResponsivePreset$",
-     "note": "Clip-on light bar for the monitor, no glare.",
-     "check": true
+     "brand": "Apple",
+     "name": "Magic Mouse (USB-C), Black",
+     "note": "For the Mac mini desk.",
+     "img": "",
+     "url": "",
+     "price": "$99",
+     "check": false,
+     "muse": "Apple Magic Mouse USB-C — Black"
     },
     {
-     "brand": "Fully (Herman Miller)",
-     "name": "Jarvis Dual Monitor Arm, Black",
-     "price": "$275.00",
-     "url": "https://store.hermanmiller.com/home-desk-accessories/jarvis-dual-monitor-arm/100345746.html?lang=en_US",
-     "img": "https://images.hermanmiller.group/m/55e773585c503a59/W-FUL_2548840_100345746_black_f.png",
-     "note": "Holds the two 27-inch monitors and rotates them to portrait.",
-     "check": false
+     "brand": "Elgato",
+     "name": "Stream Deck MK.2 (15-key), Black",
+     "note": "15 buttons for one-tap switching between the Mac and the PC.",
+     "img": "https://images.ctfassets.net/h50kqpe25yx1/7Cwo01eNtXbhr1fsum2248/28c5f862966fa0c48353d3a80ff33c99/Stream-Deck-Social-Graph.jpg",
+     "url": "https://elgato.com/en/stream-deck-mk2",
+     "price": "$119.99",
+     "check": false,
+     "muse": "Elgato Stream Deck MK.2"
     },
     {
      "brand": "Ergotron",
      "name": "HX Desk Mount Monitor Arm, Matte Black (45-475-224)",
-     "price": "$354.99",
-     "url": "https://www.adorama.com/egt45475224.html",
-     "img": "https://www.adorama.com/images/300x300/ergotron-hx-desk-mount-matte-black_egt45475224.webp",
      "note": "Heavy-duty arm rated up to 49 inches to float the 48-inch LG C5 over the desk.",
-     "check": false
+     "img": "https://www.adorama.com/images/300x300/ergotron-hx-desk-mount-matte-black_egt45475224.webp",
+     "url": "https://www.adorama.com/egt45475224.html",
+     "price": "$409",
+     "check": false,
+     "muse": "Ergotron HX arm (premium, 48in center)"
+    },
+    {
+     "brand": "Fully (Herman Miller)",
+     "name": "Jarvis Dual Monitor Arm, Black",
+     "note": "Holds the two 27-inch monitors and rotates them to portrait.",
+     "img": "https://images.hermanmiller.group/m/55e773585c503a59/W-FUL_2548840_100345746_black_f.png",
+     "url": "https://store.hermanmiller.com/home-desk-accessories/jarvis-dual-monitor-arm/100345746.html?lang=en_US",
+     "price": "$275",
+     "check": false,
+     "muse": "Fully Jarvis Dual Monitor Arm (two 27in portrait)"
+    },
+    {
+     "brand": "BenQ",
+     "name": "ScreenBar Halo 2 Monitor Light Bar with wireless controller (fits curved monitors 1000R to 1800R)",
+     "note": "Clip-on light bar for the monitor, no glare.",
+     "img": "https://image.benq.com/is/image/benqco/together45-5?$ResponsivePreset$",
+     "url": "https://www.benq.com/en-us/lighting/monitor-light/screenbar-halo-2.html",
+     "price": "Check site",
+     "check": false,
+     "muse": "BenQ ScreenBar Halo 2"
     }
    ]
   },
@@ -461,57 +398,33 @@
    "items": [
     {
      "brand": "PlayStation",
-     "name": "Vertical Stand for PS5 Consoles (fits PS5 Pro)",
-     "price": "$29.00",
-     "url": "https://direct.playstation.com/en-us/buy-accessories/vertical-stand-for-ps5-consoles",
-     "img": "https://media.direct.playstation.com/is/image/sierialto/Vertical-Stand-hero-1",
-     "note": "The PS5 Pro comes without a stand. Sony says this one fits it.",
-     "check": false
-    },
-    {
-     "brand": "PlayStation",
-     "name": "$50 PlayStation Store Gift Card (digital)",
-     "price": "$50.00",
-     "url": "https://www.bestbuy.com/product/sony-50-playstation-store-gift-card-digital/J33V32HT9W",
-     "img": "https://pisces.bbystatic.com/image2/BestBuy_US/images/products/84890b42-fffb-4eec-840e-aaeaceb6e1ca.jpg",
-     "note": "Always works: games or PS Plus. Emailed code from Best Buy.",
-     "check": false
-    },
-    {
-     "brand": "PlayStation",
-     "name": "DualSense Wireless Controller, Midnight Black",
-     "price": "$54.00",
-     "url": "https://direct.playstation.com/en-us/buy-accessories/dualsense-wireless-controller-midnight-black-for-ps5-pc-mac-mobile",
-     "img": "https://media.direct.playstation.com/is/image/sierialto/2025-dualsense-ps5-controller-midnight-black-accessory-front",
-     "note": "Second controller in black for when people come over.",
-     "check": false
-    },
-    {
-     "brand": "PlayStation",
      "name": "PULSE Elite Wireless Headset, Midnight Black",
-     "price": "$149.00",
-     "url": "https://direct.playstation.com/en-us/buy-accessories/pulse-elite-wireless-headset-midnight-black-ps5",
-     "img": "https://media.direct.playstation.com/is/image/sierialto/Elite-black-Hero-1",
      "note": "Sony’s wireless headset for the PS5.",
-     "check": false
+     "img": "https://media.direct.playstation.com/is/image/sierialto/Elite-black-Hero-1",
+     "url": "https://direct.playstation.com/en-us/buy-accessories/pulse-elite-wireless-headset-midnight-black-ps5",
+     "price": "Check site",
+     "check": false,
+     "muse": "PULSE Elite Wireless Headset — Midnight Black"
     },
     {
      "brand": "PlayStation",
      "name": "DualSense Edge Wireless Controller, Midnight Black",
-     "price": "$169.00",
-     "url": "https://direct.playstation.com/en-us/buy-accessories/dualsense-edge-wireless-controller-midnight-black",
-     "img": "https://media.direct.playstation.com/is/image/sierialto/DSEdge-black-Hero-1",
      "note": "The pro controller with back paddles.",
-     "check": false
+     "img": "https://media.direct.playstation.com/is/image/sierialto/DSEdge-black-Hero-1",
+     "url": "https://direct.playstation.com/en-us/buy-accessories/dualsense-edge-wireless-controller-midnight-black",
+     "price": "Check site",
+     "check": false,
+     "muse": "DualSense Edge — Midnight Black"
     },
     {
      "brand": "PlayStation",
      "name": "PlayStation Portal Remote Player, Midnight Black",
-     "price": "$249.00",
-     "url": "https://direct.playstation.com/en-us/buy-accessories/playstation-portal-remote-player-midnight-black",
-     "img": "https://media.direct.playstation.com/is/image/sierialto/ps-portal-black-hero-1",
      "note": "Play the PS5 from anywhere in the house.",
-     "check": false
+     "img": "https://media.direct.playstation.com/is/image/sierialto/ps-portal-black-hero-1",
+     "url": "https://direct.playstation.com/en-us/buy-accessories/playstation-portal-remote-player-midnight-black",
+     "price": "Check site",
+     "check": false,
+     "muse": "PlayStation Portal — Midnight Black"
     }
    ]
   },
@@ -523,885 +436,1305 @@
     {
      "brand": "Eve",
      "name": "Eve Energy (Matter) Smart Plug & Power Meter, 2-pack",
-     "price": "$69.95",
-     "url": "https://www.apple.com/shop/product/hqeq2zm/a/eve-energy-matter-smart-plug-power-meter-2-pack",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HQEQ2_GEO_US?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1684165582805",
      "note": "Smart plugs that show energy use in Apple Home. They need a Thread hub like the Apple TV below.",
-     "check": false
-    },
-    {
-     "brand": "Aqara",
-     "name": "Doorbell Camera Hub G410 (Video Doorbell G410)",
-     "price": "$144.99",
-     "url": "https://us.aqara.com/products/video-doorbell-g410",
-     "img": "https://us.aqara.com/cdn/shop/files/AqaraSmartVideoDoorbellG410_1.webp?v=1751944817",
-     "note": "Video doorbell with HomeKit Secure Video. It also works as a Thread hub.",
-     "check": false
-    },
-    {
-     "brand": "Aqara",
-     "name": "Hub M3 (Matter controller; Zigbee, Thread, Wi-Fi)",
-     "price": "$159.99",
-     "url": "https://us.aqara.com/products/hub-m3",
-     "img": "https://us.aqara.com/cdn/shop/files/0000_M3.webp?v=1738916653",
-     "note": "Hub that brings Aqara sensors into Apple Home.",
-     "check": false
-    },
-    {
-     "brand": "Apple",
-     "name": "Apple TV 4K (4th generation)",
-     "price": "$299.00",
-     "url": "https://www.apple.com/shop/buy-tv/apple-tv-4k",
-     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/apple-tv-4k-hero-select-202610?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1790131173589",
-     "note": "The new Apple TV has Thread built in, so it becomes the hub for the whole smart home. My HomePod is too old to do that.",
-     "check": false
+     "img": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/HQEQ2_GEO_US?wid=1200&hei=630&fmt=jpeg&qlt=95&.v=1684165582805",
+     "url": "https://www.apple.com/shop/product/hqeq2zm/a/eve-energy-matter-smart-plug-power-meter-2-pack",
+     "price": "$69.95",
+     "check": false,
+     "muse": "Eve Energy Matter Smart Plug & Power Meter 2-pack"
     }
    ]
   },
   {
    "id": "sonos",
    "title": "Sonos",
-   "blurb": "I don’t own any Sonos yet, so any of these starts it. They all work with AirPlay from my phone.",
+   "blurb": "I don’t own any Sonos yet. An Era 100 for the bathroom and a full Sub for the main room are the two I want.",
    "items": [
     {
      "brand": "Sonos",
-     "name": "Sonos Era 100 Wall Mount",
-     "price": "$69.00",
-     "url": "https://www.sonos.com/en-us/shop/sonos-era-100-wall-mount",
-     "img": "https://media.sonos.com/images/znqtjj88/production/8e5ff1b1f3a445409a521865d96e901e08ee2f86-2000x2000.png",
-     "note": "Clean wall mount for an Era 100.",
-     "check": false
+     "name": "Era 100 smart speaker, Black",
+     "note": "For the bathroom.",
+     "img": "",
+     "url": "",
+     "price": "$219",
+     "check": false,
+     "muse": "Sonos Era 100 — bathroom"
     },
     {
      "brand": "Sonos",
-     "name": "Era 100 smart speaker",
-     "price": "$179.00",
-     "url": "https://www.sonos.com/en-us/shop/era-100",
-     "img": "https://media.sonos.com/images/znqtjj88/production/c730c924a2d9fe4d3a3b9b9cb7432b7afd0ab392-2000x2000.png",
-     "note": "Compact speaker for any room.",
-     "check": false
-    },
-    {
-     "brand": "Sonos",
-     "name": "Roam 2 portable waterproof speaker",
-     "price": "$179.00",
-     "url": "https://www.sonos.com/en-us/shop/roam-2",
-     "img": "https://media.sonos.com/images/znqtjj88/production/110a711ffb1d9ec82743734ef7477a7d400c8d11-2400x2400.png",
-     "note": "Small waterproof speaker for outside or the gym.",
-     "check": false
-    },
-    {
-     "brand": "Sonos",
-     "name": "Era 300 spatial audio speaker",
-     "price": "$399.00",
-     "url": "https://www.sonos.com/en-us/shop/era-300",
-     "img": "https://media.sonos.com/images/znqtjj88/production/1dfecdf1513cd96cd28e789adac4957b97adf50b-1800x1800.png",
-     "note": "Room-filling speaker with Dolby Atmos for music.",
-     "check": false
-    },
-    {
-     "brand": "Sonos",
-     "name": "Sub Mini compact subwoofer",
-     "price": "$499.00",
-     "url": "https://www.sonos.com/en-us/shop/sub-mini",
-     "img": "https://media.sonos.com/images/znqtjj88/production/172f10868dcaeef227f3e634fbdc75aa62e382f2-1671x1672.png",
-     "note": "Subwoofer that adds bass to a pair of Era speakers.",
-     "check": false
-    },
-    {
-     "brand": "Sonos",
-     "name": "Move 2 portable speaker",
-     "price": "$499.00",
-     "url": "https://www.sonos.com/en-us/shop/move-2",
-     "img": "https://media.sonos.com/images/znqtjj88/production/87e816c0a480d8a27c1d379e02e84d84f6db5041-1280x1280.png",
-     "note": "Big portable speaker with a 24-hour battery.",
-     "check": false
+     "name": "Sub 4 subwoofer, Black",
+     "note": "The full-size Sub for the main room.",
+     "img": "",
+     "url": "",
+     "price": "$899",
+     "check": false,
+     "muse": "Sonos Sub 4 — Black"
     }
    ]
   },
   {
    "id": "city",
    "title": "Man City",
-   "blurb": "City is the club. Tops in size M.",
+   "blurb": "City is the club. Tops in size M. No hats.",
    "items": [
     {
      "brand": "Man City",
      "name": "Manchester City Mascot Plastic Mug (Blue)",
-     "price": "$13.00",
-     "url": "https://shop.mancity.com/us/en/manchester-city-mascot-plastic-mug/701227535-blue.html",
-     "img": "",
      "note": "Cheap and fun desk mug.",
-     "check": false
-    },
-    {
-     "brand": "Man City",
-     "name": "Manchester City Away Varsity Beanie (Black)",
-     "price": "$25.00",
-     "url": "https://shop.mancity.com/us/en/manchester-city-away-varsity-beanie/701223679-black.html",
-     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dwaf5d0b11/images/large/701223679001_pp_01_mcfc.png?sw=1600&sh=1600&sm=fit",
-     "note": "Black beanie that goes with everything.",
-     "check": false
-    },
-    {
-     "brand": "Man City",
-     "name": "Manchester City Essentials Beanie 2025/26 (Team Light Blue)",
-     "price": "$26.00",
-     "url": "https://shop.mancity.com/us/en/manchester-city-essentials-beanie-2025-26/701237265-teamlightblue.html",
      "img": "",
-     "note": "Sky blue City beanie.",
-     "check": false
-    },
-    {
-     "brand": "Puma",
-     "name": "Manchester City Home Authentic Jersey 2025/26 In Gift Box (Team Light Blue)",
-     "price": "$43.05",
-     "url": "https://shop.mancity.com/us/en/manchester-city-authentic-home-jersey-2025-26/701237106001803.html",
-     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dwbf8914a0/images/large/701237106001_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
-     "note": "Real price: 70% off $143.50 on the official City store as of December 9. Comes in a gift box. Size M.",
-     "check": false
+     "url": "https://shop.mancity.com/us/en/manchester-city-mascot-plastic-mug/701227535-blue.html",
+     "price": "$13",
+     "check": false,
+     "muse": "Mascot Plastic Mug — Blue"
     },
     {
      "brand": "Puma",
      "name": "Manchester City Training All Weather Jacket 2025/26 (Blue)",
-     "price": "$42.50",
-     "url": "https://shop.mancity.com/us/en/manchester-city-training-all-weather-jacket-2025-26/701237202-blue.html",
-     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dwd1611f1d/images/large/701237202002_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
      "note": "The team’s own training jacket. Good for cold Sunday mornings at 7v7. Size M.",
-     "check": false
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dwd1611f1d/images/large/701237202002_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
+     "url": "https://shop.mancity.com/us/en/manchester-city-training-all-weather-jacket-2025-26/701237202-blue.html",
+     "price": "$42.50",
+     "check": false,
+     "muse": "Training All Weather Jacket 2025/26 — Blue"
     },
     {
      "brand": "Man City",
      "name": "Manchester City Luxury Scarf (Navy)",
-     "price": "$42.50",
-     "url": "https://shop.mancity.com/us/en/manchester-city-luxury-scarf/701233522-navy.html",
-     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw73eead5f/images/large/701233522001_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
      "note": "Premium club scarf for match days.",
-     "check": false
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw73eead5f/images/large/701233522001_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
+     "url": "https://shop.mancity.com/us/en/manchester-city-luxury-scarf/701233522-navy.html",
+     "price": "$42.50",
+     "check": false,
+     "muse": "Luxury Scarf — Navy"
+    },
+    {
+     "brand": "Puma",
+     "name": "Manchester City Home Authentic Jersey 2025/26 In Gift Box (Team Light Blue)",
+     "note": "Real price: 70% off $143.50 on the official City store as of December 9. Comes in a gift box. Size M.",
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dwbf8914a0/images/large/701237106001_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
+     "url": "https://shop.mancity.com/us/en/manchester-city-authentic-home-jersey-2025-26/701237106001803.html",
+     "price": "$43.05",
+     "check": false,
+     "muse": "Home Authentic Jersey 2025/26 Gift Box"
     },
     {
      "brand": "Puma",
      "name": "Manchester City FtblNrgy+ Retro Jersey (Burgundy)",
-     "price": "$52.50",
-     "url": "https://shop.mancity.com/us/en/manchester-city-ftblnrgy%2B-retro-jersey/701235079-burgundy.html",
-     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw39a21782/images/large/701235079001_pp_01_MCFC.png?sw=800&sh=800&sm=fit",
      "note": "Retro-style Puma jersey in burgundy. Size M.",
-     "check": false
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw39a21782/images/large/701235079001_pp_01_MCFC.png?sw=800&sh=800&sm=fit",
+     "url": "https://shop.mancity.com/us/en/manchester-city-ftblnrgy%2B-retro-jersey/701235079-burgundy.html",
+     "price": "$52.50",
+     "check": false,
+     "muse": "FtblNrgy+ Retro Jersey — Burgundy"
     },
     {
      "brand": "Man City",
      "name": "Manchester City 1989 Retro Home Shirt (Light Blue)",
-     "price": "$55.50",
-     "url": "https://shop.mancity.com/us/en/manchester-city-1989-retro-home-shirt/701220752-lightblue.html",
-     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw6a52c279/images/large/701220752001_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
      "note": "The 1989 retro home shirt. Size M.",
-     "check": false
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw6a52c279/images/large/701220752001_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
+     "url": "https://shop.mancity.com/us/en/manchester-city-1989-retro-home-shirt/701220752-lightblue.html",
+     "price": "$55.50",
+     "check": false,
+     "muse": "1989 Retro Home Shirt"
     },
     {
      "brand": "Puma",
      "name": "Manchester City PUMATECH Woven Jacket 2025/26 (Blue)",
-     "price": "$60.00",
-     "url": "https://shop.mancity.com/us/en/manchester-city-pumatech-woven-jacket-2025-26/701237562-blue.html",
-     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw0e36f150/images/large/701237562002_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
      "note": "Lightweight everyday club jacket. Size M.",
-     "check": false
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw0e36f150/images/large/701237562002_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
+     "url": "https://shop.mancity.com/us/en/manchester-city-pumatech-woven-jacket-2025-26/701237562-blue.html",
+     "price": "$60",
+     "check": false,
+     "muse": "PUMATECH Woven Jacket — Blue"
     },
     {
      "brand": "Puma",
      "name": "Manchester City Third Jersey 2025/26",
-     "price": "$100.00",
-     "url": "https://shop.mancity.com/us/en/manchester-city-third-jersey-2025-26/701237142-blue.html",
-     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw5bad4fb4/images/large/701237142AB001_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
      "note": "This season’s third kit, grey with neon green. Size M.",
-     "check": false
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw5bad4fb4/images/large/701237142AB001_pp_01_mcfc.png?sw=800&sh=800&sm=fit",
+     "url": "https://shop.mancity.com/us/en/manchester-city-third-jersey-2025-26/701237142-blue.html",
+     "price": "$100",
+     "check": false,
+     "muse": "Third Jersey 2025/26"
+    },
+    {
+     "brand": "Puma",
+     "name": "Manchester City Home Authentic Jersey 2026/27 with ENZO 17",
+     "note": "The official matchday version, size M.",
+     "img": "",
+     "url": "https://shop.mancity.com/us/en/manchester-city-home-authentic-jersey-2026-27-with-enzo-17-printing/701248473HB001806.html",
+     "price": "From $139",
+     "check": false,
+     "muse": "Home Authentic Jersey 2026/27 — ENZO 17"
+    },
+    {
+     "brand": "Puma",
+     "name": "Manchester City Home Jersey 2026/27, Special Edition 10 Years with Pep",
+     "note": "Limited edition celebrating Pep’s ten years, size M.",
+     "img": "",
+     "url": "https://shop.mancity.com/us/en/manchester-city-home-jersey-2026-27-with-special-edition-printing/701242784-GUARDIOLA-TeamLightBlue-IcyBlue-PepSpecial.html",
+     "price": "$114.50",
+     "check": false,
+     "muse": "Home Jersey 2026/27 — SPECIAL EDITION 10 Years with Pep"
     },
     {
      "brand": "Puma",
      "name": "Manchester City Away Jersey 2025/26 With HAALAND 9 Printing (Black)",
-     "price": "$120.50",
-     "url": "https://shop.mancity.com/us/en/manchester-city-away-jersey-2025-26-with-haaland-9-printing/701237135BW001804.html",
-     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw529dcd90/images/large/701237135BS001_pp_01_mcfc.png?sw=1600&sh=1600&sm=fit",
      "note": "The all-black away kit with Haaland 9 on the back. Size M.",
-     "check": false
+     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw529dcd90/images/large/701237135BS001_pp_01_mcfc.png?sw=1600&sh=1600&sm=fit",
+     "url": "https://shop.mancity.com/us/en/manchester-city-away-jersey-2025-26-with-haaland-9-printing/701237135BW001804.html",
+     "price": "$120.50",
+     "check": false,
+     "muse": "Away Jersey 2025/26 — Haaland 9 Black"
     },
     {
-     "brand": "Man City",
-     "name": "Manchester City Marmoush Framed Signed Home Shirt 2025/26 (Blue)",
-     "price": "$600.00",
-     "url": "https://shop.mancity.com/us/en/manchester-city-marmoush-framed-signed-home-shirt-2025-26/701242650-blue.html",
-     "img": "https://shop.mancity.com/dw/image/v2/BDWJ_PRD/on/demandware.static/-/Sites-master-catalog-MAN/default/dw391037f4/images/large/701242650001_pp_01_mcfc.png?sw=1600&sh=1600&sm=fit",
-     "note": "Signed and framed current home shirt from the club store. The big one for the wall.",
-     "check": false
+     "brand": "Puma",
+     "name": "Manchester City Home Authentic Jersey 2026/27 with ANDERSON 5",
+     "note": "The official matchday version, size M.",
+     "img": "",
+     "url": "https://shop.mancity.com/us/en/manchester-city-home-authentic-jersey-2026-27-with-anderson-5-printing/701248473GN001804.html",
+     "price": "From $161",
+     "check": false,
+     "muse": "Home Authentic Jersey 2026/27 — ANDERSON 5"
+    },
+    {
+     "brand": "Puma",
+     "name": "Manchester City 2023/24 Away Authentic Shirt, De Bruyne 17, size M",
+     "note": "A retro pick. This one is used, so check its condition on the listing.",
+     "img": "",
+     "url": "https://www.ebay.com/itm/168904148490",
+     "price": "£49.99+",
+     "check": false,
+     "muse": "2023/24 Away Authentic Shirt — De Bruyne 17, Medium"
+    },
+    {
+     "brand": "Signed Memorabilia Shop",
+     "name": "Framed Erling Haaland signed City shirt",
+     "note": "Haaland is the only signed shirt I want. Check it comes with the club certificate.",
+     "img": "",
+     "url": "https://signedmemorabiliashop.co.uk/product/framed-erling-haaland-of-city-signed-shirt-official-club-certificate-2/",
+     "price": "£695",
+     "check": false,
+     "muse": "Framed Haaland Signed Shirt — official club certificate claimed"
     }
    ]
   },
   {
-   "id": "nike",
-   "title": "Nike",
-   "blurb": "Shoes US 10, tops and bottoms M. Gym five days a week, 7v7 on Sundays.",
+   "id": "tees",
+   "title": "Everyday tees",
+   "blurb": "White tees: S for a fitted look or M for relaxed. White only.",
    "items": [
     {
      "brand": "Nike",
-     "name": "Nike Everyday Plus Cushioned Training Crew Socks, 6 Pairs (Multi-Color)",
-     "price": "$28.00",
-     "url": "https://www.nike.com/t/everyday-plus-cushioned-training-crew-socks-6-pairs-vlRw4Q/SX6897-965",
+     "name": "Essential Cotton Stretch Crew-Neck Tee, White, size S (fitted)",
+     "note": "Size S for a fitted look.",
      "img": "",
-     "note": "Training socks, 6 pairs. Pick size L for a US 10 shoe.",
-     "check": false
+     "url": "https://www.nike.com/t/essential-mens-cotton-stretch-crew-neck-t-shirts-2-pack-VOJpFV5Y/KE1302-100",
+     "price": "$47.50",
+     "check": false,
+     "muse": "Nike Essential Cotton Stretch Crew-Neck Tee 2-pack — White, Small (fitted)"
     },
     {
      "brand": "Nike",
-     "name": "Nike Academy Soccer Ball (White/Black/Black)",
-     "price": "$30.97",
-     "url": "https://www.nike.com/t/academy-soccer-ball-rwmMrG/HV4386-103",
-     "img": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d904ca87-c50e-49f3-a676-9af2377e15f6/NK+ACADEMY+-+FA25.png",
-     "note": "Training ball for 7v7. Size 5.",
-     "check": false
-    },
-    {
-     "brand": "Nike",
-     "name": "Nike Totality Men’s Dri-FIT 7\" Unlined Versatile Shorts (Black/Black/Iron Grey/White)",
-     "price": "$35.00",
-     "url": "https://www.nike.com/t/totality-mens-dri-fit-7-unlined-versatile-shorts-M2Jb3W/FB4196-010",
+     "name": "Essential Cotton Stretch Crew-Neck Tee, White, size M (relaxed)",
+     "note": "Size M for a relaxed look.",
      "img": "",
-     "note": "Gym shorts. Size M.",
-     "check": false
+     "url": "https://www.nike.com/t/essential-mens-cotton-stretch-crew-neck-t-shirts-2-pack-VOJpFV5Y/KE1302-100",
+     "price": "$47.50",
+     "check": false,
+     "muse": "Nike Essential Cotton Stretch Crew-Neck Tee 2-pack — White, Medium (relaxed)"
     },
     {
-     "brand": "Nike",
-     "name": "Nike Brasilia 9.5 Training Duffel Bag, Medium 60L (Black/Black/White)",
-     "price": "$47.00",
-     "url": "https://www.nike.com/t/brasilia-95-training-duffel-bag-medium-60l-m2FlMm/DH7710-010",
-     "img": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco/18e2f0d5-168c-4b2d-82b6-adce6d110701/NK+BRSLA+M+DUFF+-+9.5+(60L).png",
-     "note": "Gym bag with a separate shoe spot.",
-     "check": false
-    },
-    {
-     "brand": "Nike",
-     "name": "Nike Primary Men’s Dri-FIT Short-Sleeve Versatile Top (White)",
-     "price": "$60.00",
-     "url": "https://www.nike.com/t/primary-mens-dri-fit-short-sleeve-versatile-top-XK77j1/DV9831-100",
-     "img": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/308ea338-dec1-40ee-87a5-bf7ed4db657a/M+NK+DF+PRIMARY+STMT+SS.png",
-     "note": "Sweat-wicking training tee. Size M.",
-     "check": false
-    },
-    {
-     "brand": "Nike",
-     "name": "Nike Club Men’s Pullover Fleece Hoodie (Black/Black/White)",
-     "price": "$65.97",
-     "url": "https://www.nike.com/t/club-mens-pullover-fleece-hoodie-SKnwG7/FN3859-010",
-     "img": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/a55ead3e-1096-4ded-9af0-77dcce14d456/M+NK+CLUB+BB+PO+HOODIE.png",
-     "note": "Everyday black hoodie. Size M.",
-     "check": false
-    },
-    {
-     "brand": "Nike",
-     "name": "Nike Strike Men’s Dri-FIT Soccer 1/2-Zip Drill Top (Black/Anthracite/White)",
-     "price": "$75.00",
-     "url": "https://www.nike.com/t/strike-mens-dri-fit-soccer-1-2-zip-drill-top-FKZXl4/FN2403-025",
-     "img": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/d118ef79-a272-46f4-88d3-0a57e0d798fb/M+NK+DF+STRK+DRIL+TOP.png",
-     "note": "Warm-up half-zip for Sunday 7v7. Size M.",
-     "check": false
-    },
-    {
-     "brand": "Nike",
-     "name": "Nike Phantom 6 Low Academy Turf Soccer Shoes (Black/Black/Illusion Green)",
-     "price": "$80.97",
-     "url": "https://www.nike.com/t/phantom-6-low-academy-turf-soccer-shoes-v9HSpHHd/HQ2325-001",
-     "img": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/84863ea3-407e-4f3d-84af-ced5019e3863/PHANTOM+6+LOW+ACAD+TF.png",
-     "note": "Turf shoes made for 7v7. US 10.",
-     "check": false
-    },
-    {
-     "brand": "Nike",
-     "name": "Nike Pegasus 42 Men’s Road Running Shoes (Pure Platinum/Work Blue/Mineral Slate/Dark Obsidian)",
-     "price": "$116.97",
-     "url": "https://www.nike.com/t/pegasus-42-mens-road-running-shoes-S1bYkOza/IB1873-005",
-     "img": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/acded880-5c9d-4681-bda5-487928c4affc/AIR+ZOOM+PEGASUS+42.png",
-     "note": "Everyday running shoe for cardio days. US 10.",
-     "check": false
-    },
-    {
-     "brand": "Nike",
-     "name": "Nike Tech Men’s Fleece Joggers (Wheat/Black)",
-     "price": "$120.00",
-     "url": "https://www.nike.com/t/tech-mens-fleece-joggers-lSDdhp/HV0959-009",
-     "img": "https://static.nike.com/a/images/t_PDP_1728_v1/f_auto,q_auto:eco,u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/fd5df984-f97e-43eb-a448-dae35e546bb3/M+NK+TCH+FLC+JGGR.png",
-     "note": "Tech Fleece joggers to match the hoodie. Size M.",
-     "check": false
-    },
-    {
-     "brand": "Nike",
-     "name": "Nike Tech Men’s Fleece Full-Zip Hoodie (College Grey/Black)",
-     "price": "$139.97",
-     "url": "https://www.nike.com/t/tech-mens-fleece-full-zip-hoodie-W07x1PWs",
-     "img": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/9c2212ce-1df7-4a76-9316-eaf3985e928b/M+NK+TCH+FLC+ERGO+FZ.png",
-     "note": "The Tech Fleece full-zip. Size M.",
-     "check": false
-    },
-    {
-     "brand": "Nike",
-     "name": "Nike Metcon 10 Men’s Workout Shoes (Black/Anthracite/White)",
-     "price": "$155.00",
-     "url": "https://www.nike.com/t/metcon-10-mens-workout-shoes-WWGl2m1D/HJ1875-001",
-     "img": "https://static.nike.com/a/images/t_default/u_9ddf04c7-2a9a-4d76-add1-d15af8f0263d,c_scale,fl_relative,w_1.0,h_1.0,fl_layer_apply/5709c27f-742f-4236-93c5-fd398cde51f9/M+NIKE+METCON+10.png",
-     "note": "Stable lifting shoe for the gym. US 10.",
-     "check": false
+     "brand": "Quince",
+     "name": "Organic Cotton Heavyweight Relaxed Tee, Bold Black, size M",
+     "note": "Heavyweight black tee for every day.",
+     "img": "",
+     "url": "https://www.quince.com/men/100-organic-cotton-heavyweight-relaxed-fit-jersey-tee?color=bold-black&size=m",
+     "price": "$29.90",
+     "check": false,
+     "muse": "Quince Organic Cotton Heavyweight Relaxed Tee — Bold Black, Medium"
     }
    ]
   },
   {
    "id": "ovo",
    "title": "OVO",
-   "blurb": "Tops in size M. OVO’s US store wouldn’t open for me, so these prices come from the Canadian store and may differ. Check the price on the site.",
+   "blurb": "Tops in size M. No hats. OVO’s US store wouldn’t open for me, so check the price on the site.",
    "items": [
     {
      "brand": "October’s Very Own",
      "name": "OVO Wool Blend Crew Sock (Heather Charcoal)",
-     "price": "Check site",
-     "url": "https://octobersveryown.com/products/wool-blend-crew-sock-heather-charcoal-a-0425-as-6414-hc",
-     "img": "https://octobersveryown.com/cdn/shop/files/A-0425-AS-6414_5963.jpg?v=1764880248",
      "note": "OVO socks, an easy stocking stuffer.",
-     "check": true,
-     "approx": "$28.00"
+     "img": "https://octobersveryown.com/cdn/shop/files/A-0425-AS-6414_5963.jpg?v=1764880248",
+     "url": "https://octobersveryown.com/products/wool-blend-crew-sock-heather-charcoal-a-0425-as-6414-hc",
+     "price": "Check site",
+     "check": false,
+     "muse": "Wool Blend Crew Sock"
     },
     {
      "brand": "October’s Very Own",
      "name": "OVO Oversized Tactical Keychain (Black)",
-     "price": "Check site",
-     "url": "https://octobersveryown.com/products/oversized-tactical-keychain-black-o-0426-op-7906-bk",
-     "img": "https://octobersveryown.com/cdn/shop/files/O-0426-OP-7906_BLACK15119.jpg?v=1795020519",
      "note": "Small OVO keychain.",
-     "check": true,
-     "approx": "$38.00"
-    },
-    {
-     "brand": "October’s Very Own",
-     "name": "OVO Beanie (Black)",
+     "img": "https://octobersveryown.com/cdn/shop/files/O-0426-OP-7906_BLACK15119.jpg?v=1795020519",
+     "url": "https://octobersveryown.com/products/oversized-tactical-keychain-black-o-0426-op-7906-bk",
      "price": "Check site",
-     "url": "https://octobersveryown.com/products/beanie-black-m-0323-hw-3978-bk",
-     "img": "https://octobersveryown.com/cdn/shop/files/M-0323-HW-3978_BLACK15315.jpg?v=1793916172",
-     "note": "Black owl beanie.",
-     "check": true,
-     "approx": "$58.00"
+     "check": false,
+     "muse": "Oversized Tactical Keychain"
     },
     {
      "brand": "October’s Very Own",
      "name": "OVO Classic Tee (Black)",
-     "price": "Check site",
-     "url": "https://octobersveryown.com/products/classic-t-shirt-black-m-0323-kt-3614-bbl",
-     "img": "https://octobersveryown.com/cdn/shop/files/M-0125-KT-5641_BLACK1973.jpg?v=1745957286",
      "note": "Everyday black owl tee. Size M.",
-     "check": true,
-     "approx": "$62.00"
-    },
-    {
-     "brand": "October’s Very Own",
-     "name": "OVO Arch OVO Wool Cap (Navy)",
+     "img": "https://octobersveryown.com/cdn/shop/files/M-0125-KT-5641_BLACK1973.jpg?v=1745957286",
+     "url": "https://octobersveryown.com/products/classic-t-shirt-black-m-0323-kt-3614-bbl",
      "price": "Check site",
-     "url": "https://octobersveryown.com/products/arch-ovo-wool-cap-navy-a-0226-hw-6890-nv",
-     "img": "https://octobersveryown.com/cdn/shop/files/A-0226-HW-6890_NAVY11916.jpg?v=1788197889",
-     "note": "Wool ball cap with the arched OVO logo.",
-     "check": true,
-     "approx": "$68.00"
-    },
-    {
-     "brand": "October’s Very Own",
-     "name": "OVO Monogram Tech Sportcap (Black)",
-     "price": "Check site",
-     "url": "https://octobersveryown.com/products/monogram-tech-sportcap-black-a-0326-hw-7497-bk",
-     "img": "https://octobersveryown.com/cdn/shop/files/A-0326-HW-7497_BLACK14016.jpg?v=1793916172",
-     "note": "Tech-fabric cap for the gym or casual wear.",
-     "check": true,
-     "approx": "$78.00"
-    },
-    {
-     "brand": "October’s Very Own",
-     "name": "OVO Down Trapper Cap (Black)",
-     "price": "Check site",
-     "url": "https://octobersveryown.com/products/down-trapper-cap-black-a-0126-hw-6889-bk",
-     "img": "https://octobersveryown.com/cdn/shop/files/A-0126-HW-6889_BLACK16093.jpg?v=1796050842",
-     "note": "Insulated trapper hat.",
-     "check": true,
-     "approx": "$78.00"
+     "check": false,
+     "muse": "Classic Tee — Black"
     },
     {
      "brand": "October’s Very Own",
      "name": "OVO Ornate Icon Tee (Black)",
-     "price": "Check site",
-     "url": "https://octobersveryown.com/products/ornate-icon-tee-black-m-0426-kt-7958-bk",
-     "img": "https://octobersveryown.com/cdn/shop/files/M-0426-KT-7958_BLACK15455.jpg?v=1795020681",
      "note": "Graphic owl tee. Size M.",
-     "check": true,
-     "approx": "$78.00"
+     "img": "https://octobersveryown.com/cdn/shop/files/M-0426-KT-7958_BLACK15455.jpg?v=1795020681",
+     "url": "https://octobersveryown.com/products/ornate-icon-tee-black-m-0426-kt-7958-bk",
+     "price": "Check site",
+     "check": false,
+     "muse": "Ornate Icon Tee"
     },
     {
      "brand": "October’s Very Own",
      "name": "OVO Signature Hoodie (Black)",
-     "price": "Check site",
-     "url": "https://octobersveryown.com/products/signature-hoodie-black-m-0425-kt-6048-bk",
-     "img": "https://octobersveryown.com/cdn/shop/files/M-0425-KT-6048_BLACK2084.jpg?v=1756152790",
      "note": "Heavyweight black hoodie. Size M.",
-     "check": true,
-     "approx": "$178.00"
+     "img": "https://octobersveryown.com/cdn/shop/files/M-0425-KT-6048_BLACK2084.jpg?v=1756152790",
+     "url": "https://octobersveryown.com/products/signature-hoodie-black-m-0425-kt-6048-bk",
+     "price": "Check site",
+     "check": false,
+     "muse": "Signature Hoodie"
     },
     {
      "brand": "October’s Very Own",
      "name": "OVO Classic Quarter-Zip Mockneck (Night Owl Navy)",
-     "price": "Check site",
-     "url": "https://octobersveryown.com/products/ovo-classic-1-4-zip-mock-neck-night-owl-navy-m-0325-kt-6023-nvb",
-     "img": "https://octobersveryown.com/cdn/shop/files/M-0325-KT-6023-_NIGHTOWLNAVY15703.jpg?v=1794589203",
      "note": "Dressier quarter-zip mockneck. Size M.",
-     "check": true,
-     "approx": "$188.00"
+     "img": "https://octobersveryown.com/cdn/shop/files/M-0325-KT-6023-_NIGHTOWLNAVY15703.jpg?v=1794589203",
+     "url": "https://octobersveryown.com/products/ovo-classic-1-4-zip-mock-neck-night-owl-navy-m-0325-kt-6023-nvb",
+     "price": "Check site",
+     "check": false,
+     "muse": "Classic Quarter-Zip Mockneck Night Owl — Navy"
     },
     {
      "brand": "October’s Very Own",
      "name": "OVO OG Hoodie (Black)",
-     "price": "Check site",
-     "url": "https://octobersveryown.com/products/og-hoodie-black-m-0425-kt-6653-bk",
-     "img": "https://octobersveryown.com/cdn/shop/files/M-0425-KT-6653_BLACK.jpg?v=1796055346",
      "note": "The signature owl hoodie. Size M.",
-     "check": true,
-     "approx": "$228.00"
+     "img": "https://octobersveryown.com/cdn/shop/files/M-0425-KT-6653_BLACK.jpg?v=1796055346",
+     "url": "https://octobersveryown.com/products/og-hoodie-black-m-0425-kt-6653-bk",
+     "price": "Check site",
+     "check": false,
+     "muse": "OG Hoodie"
     },
     {
      "brand": "October’s Very Own",
      "name": "OVO Sweater Fleece Quarter Zip Hoodie (Black Heather Grey)",
-     "price": "Check site",
-     "url": "https://octobersveryown.com/products/sweater-fleece-quarter-zip-hoodie-black-heather-grey-m-0426-kt-7323-ler",
-     "img": "https://octobersveryown.com/cdn/shop/files/M-0426-KT-7323_BLACK15061.jpg?v=1793916176",
      "note": "Fleece quarter-zip hoodie from the winter drop. Size M.",
-     "check": true,
-     "approx": "$228.00"
+     "img": "https://octobersveryown.com/cdn/shop/files/M-0426-KT-7323_BLACK15061.jpg?v=1793916176",
+     "url": "https://octobersveryown.com/products/sweater-fleece-quarter-zip-hoodie-black-heather-grey-m-0426-kt-7323-ler",
+     "price": "Check site",
+     "check": false,
+     "muse": "Sweater Fleece Quarter Zip"
     }
    ]
   },
   {
    "id": "designer",
-   "title": "Designer &amp; belts",
-   "blurb": "Belt size 85 cm (waist 29 to 30). Tops in size M.",
+   "title": "Designer",
+   "blurb": "Subtle branding, pieces that last. Shoes US 10, belts 85 cm (waist 29 to 30), tops and jackets M. No hats, no designer tees and no designer wallets.",
    "items": [
     {
-     "brand": "Louis Vuitton",
-     "name": "LV Initiales 40mm Belt, Matte Black, Monogram Eclipse",
-     "price": "$535",
-     "url": "https://us.louisvuitton.com/eng-us/products/lv-initiales-40mm-matte-black-belt-monogram-eclipse-nvprod6330012v/M4482S",
-     "img": "img/lv.jpg",
-     "note": "The black-on-black one with the matte LV buckle. Order size 85.",
-     "check": false
+     "brand": "Off-White",
+     "name": "Out Of Office sneakers, Black/White, EU 43 (US 10)",
+     "note": "",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/off-white-out-of-office-sneakers-item-20141127.aspx",
+     "price": "$406",
+     "check": false,
+     "muse": "Off-White Out Of Office sneakers — Black/White EU43"
+    },
+    {
+     "brand": "Burberry",
+     "name": "Reversible Check pin belt, 85 cm",
+     "note": "I’d wear the plain black side.",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/burberry-reversible-check-pin-belt-item-32565004.aspx",
+     "price": "$295",
+     "check": false,
+     "muse": "Burberry reversible Check pin belt 85cm"
+    },
+    {
+     "brand": "Balenciaga",
+     "name": "BB thin belt, Black, 85 cm",
+     "note": "Small tonal buckle, nothing loud.",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/balenciaga-bb-thin-belt-item-14664888.aspx",
+     "price": "$366",
+     "check": false,
+     "muse": "Balenciaga BB thin belt 85cm — Black"
+    },
+    {
+     "brand": "Burberry",
+     "name": "Straight check turn-up jeans, waist 32",
+     "note": "The check only shows on the turn-up.",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/burberry-straight-check-turn-up-jeans-item-29208381.aspx",
+     "price": "$401",
+     "check": false,
+     "muse": "Burberry straight check turn-up jeans"
     },
     {
      "brand": "Ferragamo",
-     "name": "Reversible and Adjustable Gancini Belt, Black/Brown",
-     "price": "$595",
-     "url": "https://www.ferragamo.com/shop/us/en/men/belts-man/double-gancini-belts/double-adjus-686671",
-     "img": "img/ferragamo.jpg",
-     "note": "Silver Gancini buckle, reversible and adjustable so the fit is exact.",
-     "check": false
+     "name": "Reversible adjustable belt with rectangular buckle",
+     "note": "Adjustable, so it can be cut to 85 cm.",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/ferragamo-reversible-and-adjustable-belt-with-rectangular-buckle-item-20155740.aspx",
+     "price": "$442",
+     "check": false,
+     "muse": "Ferragamo reversible rectangular-buckle belt"
+    },
+    {
+     "brand": "Brunello Cucinelli",
+     "name": "Mid-rise jeans, waist 32",
+     "note": "Plain, no visible logo.",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/brunello-cucinelli-mid-rise-jeans-item-20309757.aspx",
+     "price": "$547",
+     "check": false,
+     "muse": "Brunello Cucinelli mid-rise jeans"
+    },
+    {
+     "brand": "Gucci",
+     "name": "Reversible belt with roller buckle, 85 cm",
+     "note": "I’d wear the plain leather side.",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/gucci-reversible-belt-with-roller-buckle-item-41612101.aspx",
+     "price": "$546",
+     "check": false,
+     "muse": "Gucci reversible roller-buckle belt 85cm"
+    },
+    {
+     "brand": "Tom Ford",
+     "name": "Jake sunglasses",
+     "note": "Rimless and techy.",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/tom-ford-jake-sunglasses-item-32654696.aspx",
+     "price": "$585",
+     "check": false,
+     "muse": "Tom Ford Jake sunglasses"
+    },
+    {
+     "brand": "Gucci",
+     "name": "Slim-fit jeans, Blue, waist 32",
+     "note": "",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/gucci-slim-fit-jeans-item-32683618.aspx",
+     "price": "$741",
+     "check": false,
+     "muse": "Gucci slim-fit jeans — Blue 32"
+    },
+    {
+     "brand": "Burberry",
+     "name": "Newport hooded jacket, Black, size M",
+     "note": "",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/burberry-newport-hooded-jacket-item-23745606.aspx",
+     "price": "$814",
+     "check": false,
+     "muse": "Burberry Newport hooded jacket — Black M"
+    },
+    {
+     "brand": "Gucci",
+     "name": "Como loafers, Black, US 10",
+     "note": "",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/gucci-como-loafers-item-37163888.aspx",
+     "price": "$822",
+     "check": false,
+     "muse": "Gucci Como loafers — Black US10"
+    },
+    {
+     "brand": "Zegna",
+     "name": "Leather gloves, Black",
+     "note": "",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/zegna-leather-gloves-item-36898053.aspx",
+     "price": "$855",
+     "check": false,
+     "muse": "Zegna leather gloves — Black"
+    },
+    {
+     "brand": "Brunello Cucinelli",
+     "name": "Slim-cut jeans, waist 32",
+     "note": "",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/brunello-cucinelli-slim-cut-jeans-item-22634647.aspx",
+     "price": "$900",
+     "check": false,
+     "muse": "Brunello Cucinelli slim-cut jeans"
+    },
+    {
+     "brand": "Brunello Cucinelli",
+     "name": "English-rib scarf",
+     "note": "",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/brunello-cucinelli-english-rib-scarf-item-40510221.aspx",
+     "price": "$950",
+     "check": false,
+     "muse": "Brunello Cucinelli English-rib scarf"
+    },
+    {
+     "brand": "Ferragamo",
+     "name": "Gancini loafers, Brown, US 10",
+     "note": "",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/ferragamo-gancini-loafers-item-32091404.aspx",
+     "price": "$995",
+     "check": false,
+     "muse": "Ferragamo Gancini loafers — Brown US10"
+    },
+    {
+     "brand": "Brunello Cucinelli",
+     "name": "Straight-leg jeans, waist 32",
+     "note": "",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/brunello-cucinelli-straight-leg-jeans-item-20237464.aspx",
+     "price": "$995",
+     "check": false,
+     "muse": "Brunello Cucinelli straight-leg jeans"
     },
     {
      "brand": "Balenciaga",
-     "name": "Superbusy Card Holder, Black (Arena lambskin)",
-     "price": "$305.00",
-     "url": "https://www.balenciaga.com/en-us/superbusy-card-holder-black-8018342AA9Z1000.html",
+     "name": "Track sneakers, Black, EU 43 (US 10)",
+     "note": "",
      "img": "",
-     "note": "Black textured-leather card holder.",
-     "check": false
+     "url": "https://www.farfetch.com/shopping/men/balenciaga-track-sneakers-item-13273832.aspx",
+     "price": "$1,156",
+     "check": false,
+     "muse": "Balenciaga Track sneakers — Black 43"
     },
     {
-     "brand": "Off-White",
-     "name": "Off Line Hoodie, Black, size M",
-     "price": "$335.00",
-     "url": "https://www.off---white.com/en-us/men/clothing/sweatshirts/off-line-hoodie-44MBB12NF26F00B001.html",
-     "img": "https://www.off---white.com/dw/image/v2/BGDG_PRD/on/demandware.static/-/Sites-51/default/dw0b934d28/images/zoom/44MBB12NF26F00B_001_0.jpg?sw=280&sh=372&strip=false",
-     "note": "Black Off-White hoodie, on sale. Size M.",
-     "check": false
-    },
-    {
-     "brand": "Off-White",
-     "name": "Small Arrow Skate Hoodie, Black, size M",
-     "price": "$387.00",
-     "url": "https://www.off---white.com/en-us/men/clothing/sweatshirts/small-arrow-skate-hoodie-44MBB085F26F008001.html",
-     "img": "https://www.off---white.com/dw/image/v2/BGDG_PRD/on/demandware.static/-/Sites-51/default/dw2a218d1a/images/zoom/44MBB085F26F008_001_0.jpg?sw=280&sh=372&strip=false",
-     "note": "Arrow logo skate hoodie, relaxed fit, on sale. Size M.",
-     "check": false
-    },
-    {
-     "brand": "Balenciaga",
-     "name": "Balenciaga Flames Logo Cap, Faded Black (size M; S/M/L offered)",
-     "price": "$575.00",
-     "url": "https://www.balenciaga.com/en-us/balenciaga-flames-logo-cap-faded-black-A00FI84E1B31004.html",
+     "brand": "Zegna",
+     "name": "Crew-neck fine-knit sweater, size M",
+     "note": "Plain knit.",
      "img": "",
-     "note": "Black Balenciaga cap. Size M.",
-     "check": false
+     "url": "https://www.farfetch.com/shopping/men/zegna-crew-neck-fine-knit-sweater-item-40508871.aspx",
+     "price": "$1,336",
+     "check": false,
+     "muse": "Zegna crew-neck fine-knit sweater"
     },
     {
-     "brand": "Balenciaga",
-     "name": "Shopper Phone Magnet Card Holder With Stand, Black",
-     "price": "$625.00",
-     "url": "https://www.balenciaga.com/en-us/shopper-phone-magnet-card-holder-with-stand-black-A00BO32ACWR1084.html",
+     "brand": "Zegna",
+     "name": "Melange sweater, size M",
+     "note": "Plain knit.",
      "img": "",
-     "note": "Magnetic card holder and stand for the back of the phone.",
-     "check": false
+     "url": "https://www.farfetch.com/shopping/men/zegna-melange-sweater-item-33127451.aspx",
+     "price": "$1,590",
+     "check": false,
+     "muse": "Zegna melange sweater"
+    },
+    {
+     "brand": "Zegna",
+     "name": "Oasi cashmere sweater, size M",
+     "note": "Plain knit.",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/zegna-oasi-cashmere-sweater-item-36898146.aspx",
+     "price": "$1,790",
+     "check": false,
+     "muse": "Zegna Oasi cashmere sweater"
+    },
+    {
+     "brand": "Gucci",
+     "name": "Reversible nylon jacket, size M",
+     "note": "Two jackets in one.",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/gucci-reversible-nylon-jacket-item-37165506.aspx",
+     "price": "$1,893",
+     "check": false,
+     "muse": "Gucci reversible nylon jacket — M"
+    },
+    {
+     "brand": "Prada",
+     "name": "Hooded jacket, size M",
+     "note": "Just the small triangle logo.",
+     "img": "",
+     "url": "https://www.farfetch.com/shopping/men/prada-hooded-jacket-item-19774299.aspx",
+     "price": "$2,004",
+     "check": false,
+     "muse": "Prada hooded jacket"
     }
    ]
   },
   {
    "id": "scent",
-   "title": "Fragrance &amp; gold",
-   "blurb": "Full-size bottles only.",
+   "title": "Fragrance",
+   "blurb": "Our team picks from Louis Vuitton, Creed, Burberry, Gucci and Dior. Full-size bottles only.",
    "items": [
     {
-     "brand": "Amour · Jomashop",
-     "name": "Diamond Stud Earrings, 1/4 ct, 14K Yellow Gold",
-     "price": "$157.99",
-     "url": "https://www.jomashop.com/amour-jms006034.html",
-     "img": "img/amour.jpg",
-     "note": "Natural diamonds, solid 14K gold. $157.99 with code GEMS30 at checkout, against a $540 retail.",
-     "check": false
+     "brand": "Burberry",
+     "name": "London for Men EDT 3.3oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/burberry/burberry-london/edt#339762",
+     "price": "$38.99",
+     "check": false,
+     "muse": "Burberry London for Men EDT 3.3oz"
     },
     {
-     "brand": "Nishane",
-     "name": "Hacivat Extrait de Parfum, 100ml",
-     "price": "$199.99",
-     "url": "https://www.jomashop.com/nishane-hacivat-3-4-oz-edp-spray-8681008055180.html",
-     "img": "img/hacivat.jpg",
-     "note": "Fresh pineapple and woods, lasts all day. Well under its $370 retail at Jomashop.",
-     "check": false
+     "brand": "Burberry",
+     "name": "Brit for Men EDT 3.3oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/burberry/burberry-brit/edt#294160",
+     "price": "$38.99",
+     "check": false,
+     "muse": "Burberry Brit for Men EDT 3.3oz"
     },
     {
-     "brand": "Parfums de Marly",
-     "name": "Layton Exclusif, 125ml",
-     "price": "$337.81",
-     "url": "https://www.walmart.com/ip/806116241",
-     "img": "img/layton.jpg",
-     "note": "Warm apple, vanilla and woods. The night-out one.",
-     "check": false
+     "brand": "Burberry",
+     "name": "Touch for Men EDT 3.3oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/burberry/burberry-touch/edt#340160",
+     "price": "$42.24",
+     "check": false,
+     "muse": "Burberry Touch for Men EDT 3.3oz"
+    },
+    {
+     "brand": "Burberry",
+     "name": "Hero EDP 1.6oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/burberry/burberry-hero/eau-de-parfum#448136",
+     "price": "$74.09",
+     "check": false,
+     "muse": "Burberry Hero EDP 1.6oz"
+    },
+    {
+     "brand": "Gucci",
+     "name": "Guilty Pour Homme EDT 3oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/gucci/gucci-guilty-pour-homme/edt#342938",
+     "price": "$74.74",
+     "check": false,
+     "muse": "Gucci Guilty Pour Homme EDT 3oz"
+    },
+    {
+     "brand": "Gucci",
+     "name": "Guilty Pour Homme EDP 1.6oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/gucci/gucci-guilty-pour-homme/eau-de-parfum#360911",
+     "price": "$74.74",
+     "check": false,
+     "muse": "Gucci Guilty Pour Homme EDP 1.6oz"
+    },
+    {
+     "brand": "Gucci",
+     "name": "Guilty Elixir de Parfum 2oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/gucci/gucci-guilty-elixir-de-parfum/parfum#475252",
+     "price": "$126.09",
+     "check": false,
+     "muse": "Gucci Guilty Elixir de Parfum 2oz"
+    },
+    {
+     "brand": "Gucci",
+     "name": "Intense Oud EDP 3oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/fragrances/gucci/gucci-intense-oud/eau-de-parfum#295860",
+     "price": "$128.04",
+     "check": false,
+     "muse": "Gucci Intense Oud EDP 3oz"
+    },
+    {
+     "brand": "Dior",
+     "name": "Eau Sauvage EDT 3.4oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/christian-dior/eau-sauvage/edt#121766",
+     "price": "$128.69",
+     "check": false,
+     "muse": "Dior Eau Sauvage EDT 3.4oz"
+    },
+    {
+     "brand": "Dior",
+     "name": "Sauvage EDT 3.4oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/christian-dior/dior-sauvage/edt#283046",
+     "price": "$155.99",
+     "check": false,
+     "muse": "Dior Sauvage EDT 3.4oz"
+    },
+    {
+     "brand": "Dior",
+     "name": "Homme Intense EDP 3.4oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/christian-dior/dior-homme-intense/eau-de-parfum#200108",
+     "price": "$155.99",
+     "check": false,
+     "muse": "Dior Homme Intense EDP 3.4oz"
+    },
+    {
+     "brand": "Dior",
+     "name": "Sauvage Elixir Parfum 2oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/christian-dior/dior-sauvage-elixir/parfum#418286",
+     "price": "$195.64",
+     "check": false,
+     "muse": "Dior Sauvage Elixir Parfum 2oz"
+    },
+    {
+     "brand": "Creed",
+     "name": "Millésime Impérial EDP 3.3oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/fragrances/creed/creed-millesime-imperial/eau-de-parfum#298365",
+     "price": "$337.34",
+     "check": false,
+     "muse": "Creed Millésime Impérial EDP 3.3oz"
+    },
+    {
+     "brand": "Louis Vuitton",
+     "name": "Imagination 100ml",
+     "note": "",
+     "img": "",
+     "url": "https://us.louisvuitton.com/eng-us/products/Imagination-nvprod7340011v/LP0476",
+     "price": "$360",
+     "check": false,
+     "muse": "Louis Vuitton Imagination 100ml"
+    },
+    {
+     "brand": "Louis Vuitton",
+     "name": "L'Immensité 100ml",
+     "note": "",
+     "img": "",
+     "url": "https://us.louisvuitton.com/eng-us/products/limmensite-nvprod7340014v/LP0474",
+     "price": "$360",
+     "check": false,
+     "muse": "Louis Vuitton L'Immensité 100ml"
+    },
+    {
+     "brand": "Louis Vuitton",
+     "name": "Météore 100ml",
+     "note": "",
+     "img": "",
+     "url": "https://us.louisvuitton.com/eng-us/products/meteore-nvprod7340018v/LP0471",
+     "price": "$360",
+     "check": false,
+     "muse": "Louis Vuitton Météore 100ml"
+    },
+    {
+     "brand": "Creed",
+     "name": "Silver Mountain Water EDP 3.3oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/creed/creed-silver-mountain-water/eau-de-parfum#294697",
+     "price": "$363.34",
+     "check": false,
+     "muse": "Creed Silver Mountain Water EDP 3.3oz"
+    },
+    {
+     "brand": "Creed",
+     "name": "Green Irish Tweed EDP 3.3oz",
+     "note": "",
+     "img": "",
+     "url": "https://www.fragrancenet.com/cologne/creed/creed-green-irish-tweed/eau-de-parfum#509109",
+     "price": "$382.19",
+     "check": false,
+     "muse": "Creed Green Irish Tweed EDP 3.3oz"
+    },
+    {
+     "brand": "Louis Vuitton",
+     "name": "Ombre Nomade 100ml",
+     "note": "",
+     "img": "",
+     "url": "https://us.louisvuitton.com/eng-us/products/ombre-nomade-nvprod7290021v/LP0529",
+     "price": "$455",
+     "check": false,
+     "muse": "Louis Vuitton Ombre Nomade 100ml"
     },
     {
      "brand": "Creed",
      "name": "Aventus, 100ml",
-     "price": "$510",
-     "url": "https://thewebster.com/products/578449-1110042-aventus-na",
-     "img": "img/aventus.jpg",
      "note": "The flagship. Pineapple, birch and musk.",
-     "check": false
+     "img": "img/aventus.jpg",
+     "url": "https://www.fragrancenet.com/cologne/creed/creed-aventus/eau-de-parfum#503559",
+     "price": "$461.49",
+     "check": false,
+     "muse": "Creed Aventus EDP 3.3oz"
     }
    ]
   },
   {
    "id": "gym",
    "title": "Gym &amp; recovery",
-   "blurb": "Gym five days a week, 7v7 on Sundays.",
+   "blurb": "Best of the best. Gym five days a week, 7v7 on Sundays. Shoes US 10, tops M.",
    "items": [
+    {
+     "brand": "Spider Chalk",
+     "name": "Liquid Chalk, 8 oz",
+     "note": "",
+     "img": "",
+     "url": "https://spiderchalk.com/products/spider-chalk-liquid-chalk-8oz",
+     "price": "$19.95",
+     "check": false,
+     "muse": "Spider Chalk Liquid Chalk 8oz"
+    },
+    {
+     "brand": "Cerberus",
+     "name": "Elite Figure 8 Lifting Straps",
+     "note": "",
+     "img": "",
+     "url": "https://cerberus-strength.us/products/elite-figure-8-lifting-straps",
+     "price": "$35.99",
+     "check": false,
+     "muse": "CERBERUS Elite Figure 8 Straps"
+    },
+    {
+     "brand": "A7",
+     "name": "Timeless True-Fit Bar Grip Shirt, Charcoal, size M",
+     "note": "",
+     "img": "",
+     "url": "https://a7.co/products/timeless-true-fit-mens-bar-grip-shirt-charcoal",
+     "price": "$39.95",
+     "check": false,
+     "muse": "A7 Timeless True-Fit Bar Grip Shirt — Charcoal"
+    },
+    {
+     "brand": "SBD",
+     "name": "Wrist Wraps, Stiff",
+     "note": "",
+     "img": "",
+     "url": "https://us.sbdapparel.com/products/wrist-wraps",
+     "price": "$55",
+     "check": false,
+     "muse": "SBD Wrist Wraps — Stiff"
+    },
+    {
+     "brand": "Versa Gripps",
+     "name": "Pro",
+     "note": "",
+     "img": "",
+     "url": "https://www.versagripps.com/products/pro",
+     "price": "$84.99",
+     "check": false,
+     "muse": "Versa Gripps Pro"
+    },
+    {
+     "brand": "SBD",
+     "name": "Powerlifting Knee Sleeves",
+     "note": "",
+     "img": "",
+     "url": "https://us.sbdapparel.com/products/powerlifting-knee-sleeves",
+     "price": "$145",
+     "check": false,
+     "muse": "SBD Powerlifting Knee Sleeves"
+    },
+    {
+     "brand": "TYR",
+     "name": "Men’s L-2 Lifter, Black Carbon, US 10",
+     "note": "Wide toe box.",
+     "img": "",
+     "url": "https://tyr.com/products/men-l2-lifter-005",
+     "price": "$157",
+     "check": false,
+     "muse": "TYR Men's L-2 Lifter — Black Carbon"
+    },
     {
      "brand": "Aer",
      "name": "Gym Duffel 3, Black",
-     "price": "$169",
-     "url": "https://aersf.com/products/gym-duffel-3",
-     "img": "img/aer.jpg",
      "note": "Ventilated shoe compartment and separate wet and dry storage. The everyday gym carry.",
-     "check": false
+     "img": "img/aer.jpg",
+     "url": "https://aersf.com/products/gym-duffel-3",
+     "price": "$169",
+     "check": false,
+     "muse": "Aer Gym Duffel 3 — Black"
     },
     {
-     "brand": "Therabody",
-     "name": "Theragun Mini 3rd Gen, Black",
-     "price": "Check site",
-     "url": "https://www.therabody.com/products/theragun-mini-gen-3-black?country=US",
-     "img": "https://www.therabody.com/cdn/shop/files/Mini-Gen-3-Black-PLP-Thumbnail-1.png?v=1741752124",
-     "note": "Pocket massage gun for after the gym and after 7v7. The page showed two prices, so check the site.",
-     "check": true
+     "brand": "KNKG",
+     "name": "CORE Duffel, Medium 35L, Black",
+     "note": "One gym bag is enough: this or the Aer.",
+     "img": "",
+     "url": "https://www.knkg.com/products/core-duffel",
+     "price": "$170",
+     "check": false,
+     "muse": "KNKG CORE Duffel Medium 35L — Black"
+    },
+    {
+     "brand": "SBD",
+     "name": "13mm Lever Belt",
+     "note": "The benchmark belt. Very stiff; the 10mm is comfier.",
+     "img": "",
+     "url": "https://us.sbdapparel.com/products/13mm-lever-belt",
+     "price": "$310",
+     "check": false,
+     "muse": "SBD 13mm Lever Belt"
     },
     {
      "brand": "Oura",
      "name": "Oura Ring 4, Stealth finish",
-     "price": "$349.00",
-     "url": "https://ouraring.com/store/rings/oura-ring-4/stealth",
-     "img": "https://ourahealth.imgix.net/hardware-pdp/hero-carousel/or4-stealth-angle-view.png?ixlib=js-3.8.0&auto=format&fit=max&fm=png&q=70&w=1080&s=74f3cfd8a3302b6652d498d7ca44da5f",
      "note": "Sleep and recovery tracking in the Stealth black finish. Needs Oura’s paid membership for everything.",
-     "check": false
-    }
-   ]
-  },
-  {
-   "id": "tech",
-   "title": "Tech gifts",
-   "blurb": "The fun gadget picks, tech YouTuber gift guide style. The only earbuds I want are ones I can sleep in.",
-   "items": [
-    {
-     "brand": "UGREEN",
-     "name": "Nexode Pro 65W 3-Port Ultra-Slim GaN Charger, Black",
-     "price": "$37.99",
-     "url": "https://us.ugreen.com/products/ugreen-nexode-pro-65w-gan-fast-charger",
-     "img": "https://us.ugreen.com/cdn/shop/files/nexode-pro-65w-3-port-gan-ultra-slim-fast-charger-861187.png?v=1719426292",
-     "note": "One flat charger for the laptop and phone.",
-     "check": false
+     "img": "https://ourahealth.imgix.net/hardware-pdp/hero-carousel/or4-stealth-angle-view.png?ixlib=js-3.8.0&auto=format&fit=max&fm=png&q=70&w=1080&s=74f3cfd8a3302b6652d498d7ca44da5f",
+     "url": "https://ouraring.com/store/rings/oura-ring-4/stealth",
+     "price": "$349",
+     "check": false,
+     "muse": "Oura Ring 4 — Stealth"
     },
     {
-     "brand": "Anker",
-     "name": "Anker Nano Power Bank (10K, 45W, built-in retractable USB-C cable)",
-     "price": "$59.99",
-     "url": "https://www.anker.com/products/a1638-10k-45w-power-bank",
-     "img": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A1638011_Richimage_TD01_US.png?v=1775967504",
-     "note": "Pocket power bank with its own built-in cable.",
-     "check": false
+     "brand": "Therabody",
+     "name": "Theragun Mini 3rd Gen, Black",
+     "note": "Pocket massage gun for after the gym and after 7v7. The page showed two prices, so check the site.",
+     "img": "https://www.therabody.com/cdn/shop/files/Mini-Gen-3-Black-PLP-Thumbnail-1.png?v=1741752124",
+     "url": "https://www.therabody.com/products/theragun-mini-gen-3-black?country=US",
+     "price": "Check site",
+     "check": false,
+     "muse": "Theragun Mini 3rd Gen — Black"
     },
     {
-     "brand": "Anker",
-     "name": "Anker Prime Power Bank (26K, 300W)",
-     "price": "$229.99",
-     "url": "https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank",
-     "img": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A110AH11_Richimage_TD01_US_V1_41ed3782-6e72-4335-8e1b-41b2fa7b7d35.png?v=1759116527",
-     "note": "Flagship power bank with a screen, strong enough to charge a laptop.",
-     "check": false
-    },
-    {
-     "brand": "Insta360",
-     "name": "GO Ultra thumb-size action camera, Arctic White, Standard Bundle",
-     "price": "$359.99",
-     "url": "https://store.insta360.com/product/go-ultra?c=6132&from=consumer",
-     "img": "https://res.insta360.com/static/fb10872e320340cec136f3c253004f9a/%E7%A4%BE%E5%AA%92Thumbnail%E9%85%8D%E5%9B%BE.jpg",
-     "note": "Thumb-sized camera to film 7v7 or the gym hands-free.",
-     "check": false
-    },
-    {
-     "brand": "Ray-Ban Meta",
-     "name": "Ray-Ban Meta Wayfarer (Gen 2), Matte Black, Clear lenses",
-     "price": "$379.00",
-     "url": "https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-matte-black-clear-gen-2/",
+     "brand": "Therabody",
+     "name": "Theragun PRO Plus",
+     "note": "The best massage gun there is.",
      "img": "",
-     "note": "Camera, music and AI in normal-looking glasses. Matte black.",
-     "check": false
-    },
-    {
-     "brand": "soundcore",
-     "name": "Sleep A30 noise-cancelling sleep earbuds (Moonlit White or Mist Green)",
-     "price": "$169.99",
-     "url": "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping",
-     "img": "https://cdn.shopify.com/s/files/1/0515/5553/2976/files/best-soundcore-sleep-A30-white-earbuds-for-side-sleeper_3840x.png?v=1756451154",
-     "note": "Made to sleep in, with real noise cancelling and a low profile that works when I lie on my side. Up to 10 hours. Holiday price on soundcore’s site through December 21 (normally $199.99).",
-     "check": false
-    },
-    {
-     "brand": "Ozlo",
-     "name": "Sleepbuds 2",
-     "price": "$249",
-     "url": "https://ozlosleep.com/products/sleepbuds",
-     "img": "https://ozlosleep.com/cdn/shop/files/OzloSleepbudsUSA.png?v=1796135406&width=1000",
-     "note": "The smallest sleep earbuds out (1.6 g each) and up to 14 hours, so they last all night. They switch from music to soothing masking sound once I fall asleep. $249 on Ozlo’s site right now (normally $279).",
-     "check": false
+     "url": "https://www.therabody.com/products/theragun-pro-plus",
+     "price": "$649.99",
+     "check": false,
+     "muse": "Theragun PRO Plus"
     }
    ]
   },
   {
    "id": "tesla",
    "title": "Tesla Model S",
-   "blurb": "For the 2016 Model S 90D, which I still drive. Most Tesla parts sold now are for newer cars, so these are checked to fit the older Model S.",
+   "blurb": "For the 2016 Model S 90D, which I still drive. Most Tesla parts sold now are for newer cars, so these are checked to fit the older Model S. It has a liquid silver satin wrap. I already have a J1772 adapter.",
    "items": [
     {
      "brand": "Tesery",
      "name": "Silicone Key Fob Cover for Model S, Black",
-     "price": "$6.99",
-     "url": "https://www.tesery.com/products/silicone-key-fob",
-     "img": "https://www.tesery.com/cdn/shop/products/replacement-silicone-key-fob-cover-for-tesla-model-s-model-x-839105.jpg?v=1704511059",
      "note": "Silicone cover for the car-shaped key fob.",
-     "check": false
+     "img": "https://www.tesery.com/cdn/shop/products/replacement-silicone-key-fob-cover-for-tesla-model-s-model-x-839105.jpg?v=1704511059",
+     "url": "https://www.tesery.com/products/silicone-key-fob",
+     "price": "$6.99",
+     "check": false,
+     "muse": "Silicone Key Fob Cover — Black"
+    },
+    {
+     "brand": "Chemical Guys",
+     "name": "Meticulous Matte Auto Wash",
+     "note": "Made for satin and matte finishes like my wrap.",
+     "img": "",
+     "url": "https://www.chemicalguys.com/products/meticulous-matte-auto-wash-for-crisp-satin-and-matte-finishes",
+     "price": "$13.99",
+     "check": false,
+     "muse": "Chemical Guys Meticulous Matte Auto Wash"
     },
     {
      "brand": "EVANNEX",
      "name": "Trunk Organizer for Tesla Model S (2012-2020)",
-     "price": "$19.99",
-     "url": "https://evannex.com/products/trunk-organizer-for-tesla-model-s",
-     "img": "https://evannex.com/cdn/shop/products/Trunk-Organizer-for-Tesla-Model-S-5_d25f2c4b-4585-4a99-a5bb-18039d04605e_1200x1200.jpg?v=1615479747",
      "note": "Keeps gym and soccer gear from sliding around the trunk. Fits 2012 to 2020 Model S.",
-     "check": false
+     "img": "https://evannex.com/cdn/shop/products/Trunk-Organizer-for-Tesla-Model-S-5_d25f2c4b-4585-4a99-a5bb-18039d04605e_1200x1200.jpg?v=1615479747",
+     "url": "https://evannex.com/products/trunk-organizer-for-tesla-model-s",
+     "price": "$19.99",
+     "check": false,
+     "muse": "Trunk Organizer 2012-2020"
     },
     {
-     "brand": "Lectron",
-     "name": "J1772 to Tesla (NACS) EV Adapter, 240V 80A, UL 2252 certified",
-     "price": "$45.99",
-     "url": "https://ev-lectron.com/products/lectron-j1772-to-tesla-nacs-ev-adapter-ul-2252-certified-240v-80-amp",
+     "brand": "EVANNEX",
+     "name": "Jack Pads for Tesla, set of 4 with case",
+     "note": "",
      "img": "",
-     "note": "Lets the car charge at any public J1772 charger, no retrofit needed.",
-     "check": false
+     "url": "https://evannex.com/products/jack-pads-for-tesla",
+     "price": "$28.95",
+     "check": false,
+     "muse": "Jack Pads for Tesla — set of 4 + case"
+    },
+    {
+     "brand": "Abstract Ocean",
+     "name": "Tempered Glass Screen Protector, Matte (portrait screen)",
+     "note": "For the pre-refresh portrait screen.",
+     "img": "",
+     "url": "https://www.abstractocean.com/products/ultra-premium-tempered-glass-9h-screen-protectors-for-s-x",
+     "price": "$42.99",
+     "check": false,
+     "muse": "Abstract Ocean Tempered Glass Screen Protector — Matte"
+    },
+    {
+     "brand": "EVANNEX",
+     "name": "Center Console Storage Shelf with Qi Charger",
+     "note": "Fits Model S built June 2016 or later.",
+     "img": "",
+     "url": "https://evannex.com/products/center-console-storage-shelf-for-tesla-model-s-x",
+     "price": "$45.99",
+     "check": false,
+     "muse": "Center Console Storage Shelf with Qi Charger"
     },
     {
      "brand": "Course Motorsports",
      "name": "Direct Fit Phone Mount for Tesla Model S 2012-2020 and Model X 2016-2020",
-     "price": "$50.00",
-     "url": "https://evannex.com/products/direct-fit-phone-mount-tesla-model-s-and-tesla-model-x",
-     "img": "https://evannex.com/cdn/shop/products/CourseMotorsportsdirectfitSX6_1200x1200.jpg?v=1649428638",
      "note": "Made for the 2012 to 2020 Model S dash.",
-     "check": false
+     "img": "https://evannex.com/cdn/shop/products/CourseMotorsportsdirectfitSX6_1200x1200.jpg?v=1649428638",
+     "url": "https://evannex.com/products/direct-fit-phone-mount-tesla-model-s-and-tesla-model-x",
+     "price": "$50",
+     "check": false,
+     "muse": "Direct Fit Phone Mount Model S 2012-2020"
+    },
+    {
+     "brand": "Abstract Ocean",
+     "name": "Interior Cleaning Bundle",
+     "note": "",
+     "img": "",
+     "url": "https://www.abstractocean.com/products/interior-cleaning-bundle",
+     "price": "$54",
+     "check": false,
+     "muse": "Interior Cleaning Bundle — Abstract Ocean"
     },
     {
      "brand": "AstroAI",
      "name": "L7 Portable Tire Inflator, 150 PSI, digital display and LED light",
-     "price": "$59.99",
-     "url": "https://www.astroai.com/l7-tire-inflator/ap/1000466745",
-     "img": "",
      "note": "Cordless tire inflator for any car. Good to keep in the trunk.",
-     "check": false
+     "img": "",
+     "url": "https://www.astroai.com/l7-tire-inflator/ap/1000466745",
+     "price": "$59.99",
+     "check": false,
+     "muse": "AstroAI L7 Tire Inflator"
     },
     {
      "brand": "EVANNEX",
      "name": "All-Weather Floor Mats for Tesla Model S, Complete Mat Set (\"All Other Model S Trims\" option, for dual-motor AWD such as a 2015-2016 90D)",
-     "price": "$118.95",
-     "url": "https://evannex.com/products/tesla-model-s-all-weather-floor-mats",
-     "img": "https://evannex.com/cdn/shop/products/MSpassenger_bdb27e23-58ab-4430-a476-c6544c27eeff_1200x1200.jpg?v=1615479334",
      "note": "All-weather mats for the older Model S. Pick the “All Other Model S Trims” option for the 90D.",
-     "check": false
+     "img": "https://evannex.com/cdn/shop/products/MSpassenger_bdb27e23-58ab-4430-a476-c6544c27eeff_1200x1200.jpg?v=1615479334",
+     "url": "https://evannex.com/products/tesla-model-s-all-weather-floor-mats",
+     "price": "$118.95",
+     "check": false,
+     "muse": "All-Weather Floor Mats Complete Set"
+    },
+    {
+     "brand": "Tesla",
+     "name": "All-Weather Rear Trunk Liner Set (Model S 2012 to 2020)",
+     "note": "",
+     "img": "",
+     "url": "https://shop.tesla.com/product/2012-2020-_-model-s-all-weather-rear-trunk-liner-set",
+     "price": "$190",
+     "check": false,
+     "muse": "Tesla All-Weather Rear Trunk Liner Set 2012-2020"
+    },
+    {
+     "brand": "3D MAXpider",
+     "name": "Kagu Floor Mats for Model S, Black",
+     "note": "",
+     "img": "",
+     "url": "https://evannex.com/products/3d-maxpider-2015-2020-tesla-model-s-kagu-floor-mats-black",
+     "price": "$260.98",
+     "check": false,
+     "muse": "3D MAXpider Kagu Floor Mats — Black"
+    },
+    {
+     "brand": "Tesla",
+     "name": "Mobile Connector",
+     "note": "The charging cable. I don’t have one.",
+     "img": "",
+     "url": "https://shop.tesla.com/product/mobile-connector",
+     "price": "$300",
+     "check": false,
+     "muse": "Tesla Mobile Connector (charger cable)"
+    },
+    {
+     "brand": "Tesla",
+     "name": "Enhanced Anti-theft Upgrade (Model S 2012 to 2020)",
+     "note": "",
+     "img": "",
+     "url": "https://shop.tesla.com/product/2012-2020-_-model-s-enhanced-anti-theft-upgrade",
+     "price": "$350",
+     "check": false,
+     "muse": "Tesla Enhanced Anti-theft Upgrade 2012-2020"
     }
    ]
   },
   {
-   "id": "creators",
-   "title": "Creator merch",
-   "blurb": "From the official stores of channels I watch. Tops in size M. The Sidemen and Beta Squad stores price in pounds.",
+   "id": "tech",
+   "title": "Tech gifts",
+   "blurb": "The biggest section, cheapest first: fun and useful picks in the style of the tech YouTuber gift guides. The only earbuds I want are ones I can sleep in.",
    "items": [
     {
-     "brand": "MKBHD",
-     "name": "Matte Black Everything Wristband",
-     "price": "$3.00",
-     "url": "https://mkbhd.com/products/matte-black-everything-wristband",
+     "brand": "Aqara",
+     "name": "Water Leak Sensor",
+     "note": "Needs the Aqara hub.",
      "img": "",
-     "note": "Tiny MKBHD wristband, a stocking stuffer.",
-     "check": false
+     "url": "https://us.aqara.com/products/water-leak-sensor",
+     "price": "$18.99",
+     "check": false,
+     "muse": "Aqara Water Leak Sensor"
     },
     {
-     "brand": "The Why Files",
-     "name": "6M Subscriber T-Shirt (Hecklefish design), Black, size M",
-     "price": "$20.00",
-     "url": "https://shop.thewhyfiles.com/collections/weekly-t-shirts/products/6m-subscriber-t-shirt-copy",
-     "img": "https://shop.thewhyfiles.com/cdn/shop/files/ChatGPT_Image_Aug_5_2026_12_09_36_PM.png?v=1785957018",
-     "note": "Hecklefish six-million-subscriber tee from The Why Files. Size M.",
-     "check": false
+     "brand": "SanDisk",
+     "name": "Ultra Dual Drive Go 128GB, USB-C and USB-A",
+     "note": "",
+     "img": "",
+     "url": "",
+     "price": "$27.99",
+     "check": false,
+     "muse": "SanDisk Ultra Dual Drive Go 128GB USB-C/USB-A"
     },
     {
-     "brand": "The Why Files",
-     "name": "Operation Highjump T-Shirt, Black, size M",
-     "price": "$20.00",
-     "url": "https://shop.thewhyfiles.com/collections/weekly-t-shirts/products/operation-highjump-t-shirt",
-     "img": "https://shop.thewhyfiles.com/cdn/shop/files/Urban_Portrait_in_Downtown_Daylight.png?v=1795030990",
-     "note": "Operation Highjump tee from The Why Files. Size M.",
-     "check": false
+     "brand": "Apple",
+     "name": "AirTag (2nd generation), single",
+     "note": "",
+     "img": "",
+     "url": "https://www.apple.com/shop/buy-airtag/airtag",
+     "price": "$29",
+     "check": false,
+     "muse": "Apple AirTag 2nd generation"
     },
     {
-     "brand": "MKBHD",
-     "name": "Production T-Shirt, size M",
-     "price": "$29.00",
-     "url": "https://mkbhd.com/products/production-t-shirt",
-     "img": "https://imgproxy.fourthwall.dev/Dqqkc29bTT_upygje4iAZVjQWhA6jErP1Uew0Tm1aqY/w:1200/sm:1/enc/XhrZZghla2ISY43_/07o0f6FIRIftamLV/9ljXFUavfosT-B06/SYedsezwIzkpf8Qe/WVdxFhRBIhC5Vdz-/3kJgz9A_YYp-u4-f/EBqqaCI_teokMFwM/ETyhhIt0cx0AgbQv/j1ai5A9sLcLJw_Y-/2lz5mwZkXsosVkR1/G6_33XT6VxC6In8I/furRZpG79wlqDioK/ExfeJTDEOKcp8v2r/Xr02fw.jpg",
-     "note": "MKBHD’s Production tee. Size M.",
-     "check": false
-    },
-    {
-     "brand": "Death Battle",
-     "name": "Death Battle Geometric Skull Tee, Black, size M",
+     "brand": "8BitDo",
+     "name": "Ultimate 2C Wireless Controller",
+     "note": "Hall-effect sticks that don’t drift.",
+     "img": "",
+     "url": "",
      "price": "$29.99",
-     "url": "https://deathbattle.gg/en-usd/products/death-battle-geometric-skull-tee",
-     "img": "https://imgproxy.fourthwall.dev/Ro8zfWOoPcFsZRCHiW9fpukDu9SWZEFxmajJPgiFgx0/w:1200/sm:1/enc/sC8F64G6IfYHOaMj/aYIX31ObL6FydSSY/dazxyFaR56sXqZO9/uoItUz03Okh9V_Vk/qq9RJ1xLIsv7i8Gq/Vvg9MwhXf2xSNmk2/_Tyab_59POpVPWVb/5wY0DOsEiWYVjXHI/4grQTJMJlLOcNXtl/aXQ1dVGMxa9PbC2Z/KSk0xlfDvCDl9Q1B/-4UqzAatg9fjPS1z/fatypke4hU7Je_77/WhuQ3sP3Jji_i1Vo/77stUoUab4s.png",
-     "note": "Death Battle skull logo tee. Size M.",
-     "check": false
+     "check": false,
+     "muse": "8BitDo Ultimate 2C Wireless Controller"
     },
     {
-     "brand": "Linus Tech Tips",
-     "name": "Insulated Water Bottle, 21oz (also 40oz and 64oz), Black and Gold / Stealth / Atlantic Blue and more",
-     "price": "$29.99",
-     "url": "https://www.lttstore.com/products/insulated-water-bottle",
-     "img": "https://www.lttstore.com/cdn/shop/files/lttstore_LTTWaterbottle_TransparencyFile.png?v=1744226542&width=2048",
-     "note": "LTT’s insulated bottle, gym-ready.",
-     "check": false
+     "brand": "UGREEN",
+     "name": "Nexode Pro 65W 3-Port Ultra-Slim GaN Charger, Black",
+     "note": "One flat charger for the laptop and phone.",
+     "img": "https://us.ugreen.com/cdn/shop/files/nexode-pro-65w-3-port-gan-ultra-slim-fast-charger-861187.png?v=1719426292",
+     "url": "https://us.ugreen.com/products/ugreen-nexode-pro-65w-gan-fast-charger",
+     "price": "$37.99",
+     "check": false,
+     "muse": "UGREEN Nexode Pro 65W"
     },
     {
-     "brand": "Sidemen Clothing",
-     "name": "Sundaes Character T-Shirt [Navy], size M",
-     "price": "£30.00 (GBP)",
-     "url": "https://sidemenclothing.com/products/sundaes-character-t-shirt-navy",
-     "img": "https://sidemenclothing.com/cdn/shop/files/SundaeT-ShirtNavyBack.png?v=1790159370",
-     "note": "Sidemen tee from the UK store. Size M.",
-     "check": false
+     "brand": "Chipolo",
+     "name": "Loop tracker",
+     "note": "Rechargeable and works with Find My.",
+     "img": "",
+     "url": "",
+     "price": "$39",
+     "check": false,
+     "muse": "Chipolo Loop tracker"
     },
     {
-     "brand": "Sidemen (KSI)",
-     "name": "2013 Waffle Long-Sleeve, Black/Grey, size M",
-     "price": "£35.00",
-     "url": "https://sidemenclothing.com/products/2013-raglan-waffle-longsleeve-t-shirt-black-grey",
-     "img": "https://sidemenclothing.com/cdn/shop/files/2013WaffleBlackGrey_406f2148-38ea-4183-ade0-7df1c87bb064.jpg?v=1795195537",
-     "note": "Sidemen waffle long-sleeve. The page said Coming Soon. Size M.",
-     "check": true
+     "brand": "CMF",
+     "name": "Buds Pro 2",
+     "note": "Noise cancelling with a dial on the case.",
+     "img": "",
+     "url": "",
+     "price": "$39",
+     "check": false,
+     "muse": "CMF Buds Pro 2"
     },
     {
-     "brand": "Linus Tech Tips",
-     "name": "Blank Hoodie, size M, Black / Black Fig / Dusty Olive",
+     "brand": "NEEWER",
+     "name": "Magnetic MagSafe Ring Light",
+     "note": "",
+     "img": "",
+     "url": "",
+     "price": "Under $50",
+     "check": false,
+     "muse": "NEEWER Magnetic/MagSafe Ring Light"
+    },
+    {
+     "brand": "Aqara",
+     "name": "Presence Multi-Sensor FP300",
+     "note": "",
+     "img": "",
+     "url": "https://us.aqara.com/products/presence-multi-sensor-fp300",
      "price": "$49.99",
-     "url": "https://www.lttstore.com/products/blank-hoodie",
-     "img": "https://www.lttstore.com/cdn/shop/files/1_d93438fb-1a2c-4dec-884f-e074376643c4.png?v=1791562134&width=2048",
-     "note": "LTT’s plain black hoodie with the small logo. Size M.",
-     "check": false
+     "check": false,
+     "muse": "Aqara Presence Multi-Sensor FP300"
     },
     {
-     "brand": "Beta Squad",
-     "name": "Beta Squad Established Hoodie, Black, size M",
-     "price": "£49.99",
-     "url": "https://www.betasquad.store/products/black-betasquad-hoodie",
-     "img": "https://www.betasquad.store/cdn/shop/files/IMG_1655.jpg?v=1746103711",
-     "note": "Beta Squad hoodie in black. Size M.",
-     "check": false
+     "brand": "Twelve South",
+     "name": "AirFly Pro 2",
+     "note": "Plays AirPods from plane screens and gym machines.",
+     "img": "",
+     "url": "https://www.twelvesouth.com/products/airfly-pro-2",
+     "price": "$50.99",
+     "check": false,
+     "muse": "Twelve South AirFly Pro 2"
     },
     {
-     "brand": "Death Battle",
-     "name": "Skull Hoodie, Black, size M",
-     "price": "$49.99",
-     "url": "https://deathbattle.gg/en-usd/products/skull-hoodie-2",
-     "img": "https://imgproxy.fourthwall.dev/liOi0652umuei3VHVUtaBpmvHMg2tOuJWqLKlt4-ags/w:1200/sm:1/enc/V28Es_xHxtIRbP7P/gzvhw2bwJG4DUPJc/YIBgOY2XgBmgXwgS/K5Gn4dj_ZX0Vjtm1/k1ph_pEhrvuzLH3A/1CCv-znxoFfmEQle/hW80BGm_VM4zLTdk/SfUvL84mHkKuADvO/uwMHtjcb_8XU8ZcJ/uS06NHGnPMxVroCw/xtIBczNN2BR_lpAG/LgFoU8Bswhrp2yTZ/ZzbfTceZ1vYyMZmB/0rfi9Q.png",
-     "note": "Death Battle skull hoodie. Size M.",
-     "check": false
+     "brand": "Anker",
+     "name": "Anker Nano Power Bank (10K, 45W, built-in retractable USB-C cable)",
+     "note": "Pocket power bank with its own built-in cable.",
+     "img": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A1638011_Richimage_TD01_US.png?v=1775967504",
+     "url": "https://www.anker.com/products/a1638-10k-45w-power-bank",
+     "price": "$59.99",
+     "check": false,
+     "muse": "Anker Nano Power Bank 10K"
     },
     {
-     "brand": "The Why Files",
-     "name": "Crabcat Whiskey Zip Hoodie, Black, size M",
-     "price": "$55.00",
-     "url": "https://shop.thewhyfiles.com/collections/crabcat-whiskey/products/crabcat-whiskey-zip-hoodie",
-     "img": "https://shop.thewhyfiles.com/cdn/shop/files/back-view-hoodie-mockup-of-a-man-admiring-nature-m18182-r-el2.png?v=1783017007",
-     "note": "The Why Files zip hoodie. Size M.",
-     "check": false
+     "brand": "Peak Design",
+     "name": "Mobile Tripod",
+     "note": "Folds flat on the back of the phone.",
+     "img": "",
+     "url": "https://www.peakdesign.com/products/mobile-tripod",
+     "price": "$71.96",
+     "check": false,
+     "muse": "Peak Design Mobile Tripod"
     },
     {
-     "brand": "MKBHD",
-     "name": "Chevron Hoodie, size M",
-     "price": "$65.00",
-     "url": "https://mkbhd.com/products/chevron-hoodie",
-     "img": "https://imgproxy.fourthwall.dev/4S2cmt6d9DjSZ13kDs921fNrRwCjgvFSohekWoC0nM8/w:1200/sm:1/enc/HT5VBLzVhfASxHhA/6ilzA_7X4dgqw3f5/aH-OcFV2GJkxxzCO/jcn9CLKn65FXYDPT/-StgWgBowG9RU-QN/DCEhKXwW1Wx-ieTV/DH95HynnioyNhnAt/KbD0C4mY91z1MDH5/tGdq-meT_XgC5tp_/e-cKrS8gcadaNwel/FMIsW1h6IwugVpay/43_KSlhN6PWjvBwd/EScHf-8B44-bgpa1/oK1jTg.jpg",
-     "note": "MKBHD’s Chevron hoodie. Size M.",
-     "check": false
+     "brand": "Belkin",
+     "name": "Stage PowerGrip",
+     "note": "MagSafe grip, power bank and shutter button in one.",
+     "img": "",
+     "url": "",
+     "price": "$79.99",
+     "check": false,
+     "muse": "Belkin Stage PowerGrip"
     },
     {
-     "brand": "Linus Tech Tips",
-     "name": "LTT Ratcheting Screwdriver, Black and Orange or All Black handle",
-     "price": "$69.99",
-     "url": "https://lttstore.com/products/screwdriver",
-     "img": "https://www.lttstore.com/cdn/shop/files/lttstore_LTTScrewdriver_TransparencyFile.png?v=1744236910&width=2048",
-     "note": "LTT’s famous ratcheting screwdriver, great for PC builds.",
-     "check": false
+     "brand": "DJI",
+     "name": "Mic Mini",
+     "note": "",
+     "img": "",
+     "url": "",
+     "price": "$99",
+     "check": false,
+     "muse": "DJI Mic Mini"
     },
     {
-     "brand": "Sidemen Clothing",
-     "name": "Astro Fleece Hoodie [Ash Grey], size M",
-     "price": "£85.00 (GBP)",
-     "url": "https://sidemenclothing.com/products/astro-fleece-hoodie-grey",
-     "img": "https://sidemenclothing.com/cdn/shop/files/AstroFleeceHoodieAshGreyFrontNEW.jpg?v=1786105720",
-     "note": "Sidemen fleece hoodie from the UK store. Size M.",
-     "check": false
+     "brand": "Belkin",
+     "name": "UltraCharge 3-in-1 Foldable Magnetic Charger, Qi2 25W",
+     "note": "Folds up for travel.",
+     "img": "",
+     "url": "https://www.belkin.com/p/3-in-1-foldable-magnetic-charger-with-qi2-25w/BBB009-BL.html",
+     "price": "$99.99",
+     "check": false,
+     "muse": "Belkin UltraCharge 3-in-1 Foldable Qi2 25W"
     },
     {
-     "brand": "Linus Tech Tips",
-     "name": "The Original LTT Backpack, 35L",
-     "price": "$249.99",
-     "url": "https://www.lttstore.com/products/backpack",
-     "img": "https://www.lttstore.com/cdn/shop/files/1_eb09043d-5ec6-4480-9046-ca78c9c5b8df.png?v=1753735926&width=2048",
-     "note": "The big LTT tech backpack, fits gym clothes too.",
-     "check": false
+     "brand": "Anker",
+     "name": "Prime Power Bank (20K, 220W)",
+     "note": "",
+     "img": "",
+     "url": "https://www.anker.com/products/a110b-anker-prime-20k-220w-power-bank",
+     "price": "$119.99",
+     "check": false,
+     "muse": "Anker Prime Power Bank 20K 220W"
+    },
+    {
+     "brand": "Apple",
+     "name": "HomePod mini",
+     "note": "Also works as a Thread hub for the smart home.",
+     "img": "",
+     "url": "https://www.apple.com/shop/buy-homepod/homepod-mini",
+     "price": "$149",
+     "check": false,
+     "muse": "Apple HomePod mini 2"
+    },
+    {
+     "brand": "DJI",
+     "name": "Mic 3",
+     "note": "",
+     "img": "",
+     "url": "https://www.bestbuy.com/product/dji-mic-3-2-tx-1-mobile-rx-wireless-omnidirectional-microphone-system-black/JJ82LX3K4G/sku/6685907",
+     "price": "$169.99",
+     "check": false,
+     "muse": "DJI Mic 3"
+    },
+    {
+     "brand": "soundcore",
+     "name": "Sleep A30 noise-cancelling sleep earbuds (Moonlit White or Mist Green)",
+     "note": "Made to sleep in, with real noise cancelling and a low profile that works when I lie on my side. Up to 10 hours. Holiday price on soundcore’s site through December 21 (normally $199.99).",
+     "img": "https://cdn.shopify.com/s/files/1/0515/5553/2976/files/best-soundcore-sleep-A30-white-earbuds-for-side-sleeper_3840x.png?v=1756451154",
+     "url": "https://www.soundcore.com/products/d1301-sleep-a30-smart-anc-earbuds-for-sleeping",
+     "price": "$169.99",
+     "check": false,
+     "muse": "soundcore Sleep A30"
+    },
+    {
+     "brand": "Shokz",
+     "name": "OpenFit 2",
+     "note": "Open-ear, comfy all day.",
+     "img": "",
+     "url": "",
+     "price": "$179.95",
+     "check": false,
+     "muse": "Shokz OpenFit 2"
+    },
+    {
+     "brand": "Insta360",
+     "name": "Flow 2 Pro gimbal",
+     "note": "AI tracking follows me around.",
+     "img": "",
+     "url": "",
+     "price": "$189.99",
+     "check": false,
+     "muse": "Insta360 Flow 2 Pro gimbal"
+    },
+    {
+     "brand": "Anker",
+     "name": "Anker Prime Power Bank (26K, 300W)",
+     "note": "Flagship power bank with a screen, strong enough to charge a laptop.",
+     "img": "https://cdn.shopify.com/s/files/1/0493/9834/9974/files/A110AH11_Richimage_TD01_US_V1_41ed3782-6e72-4335-8e1b-41b2fa7b7d35.png?v=1759116527",
+     "url": "https://www.anker.com/products/a110a-anker-prime-26k-300w-power-bank",
+     "price": "$229.99",
+     "check": false,
+     "muse": "Anker Prime Power Bank 26K"
+    },
+    {
+     "brand": "Ozlo",
+     "name": "Sleepbuds 2",
+     "note": "The smallest sleep earbuds out (1.6 g each) and up to 14 hours, so they last all night. They switch from music to soothing masking sound once I fall asleep. $249 on Ozlo’s site right now (normally $279).",
+     "img": "https://ozlosleep.com/cdn/shop/files/OzloSleepbudsUSA.png?v=1796135406&width=1000",
+     "url": "https://ozlosleep.com/products/sleepbuds",
+     "price": "$249",
+     "check": false,
+     "muse": "Ozlo Sleepbuds 2"
+    },
+    {
+     "brand": "Aqara",
+     "name": "Smart Lock U400",
+     "note": "",
+     "img": "",
+     "url": "https://us.aqara.com/products/smart-lock-u400",
+     "price": "$269.99",
+     "check": false,
+     "muse": "Aqara Smart Lock U400"
+    },
+    {
+     "brand": "Insta360",
+     "name": "GO Ultra thumb-size action camera, Arctic White, Standard Bundle",
+     "note": "Thumb-sized camera to film 7v7 or the gym hands-free.",
+     "img": "https://res.insta360.com/static/fb10872e320340cec136f3c253004f9a/%E7%A4%BE%E5%AA%92Thumbnail%E9%85%8D%E5%9B%BE.jpg",
+     "url": "https://store.insta360.com/product/go-ultra?c=6132&from=consumer",
+     "price": "$359.99",
+     "check": false,
+     "muse": "Insta360 GO Ultra"
+    },
+    {
+     "brand": "Ray-Ban Meta",
+     "name": "Ray-Ban Meta Wayfarer (Gen 2), Matte Black, Clear lenses",
+     "note": "Camera, music and AI in normal-looking glasses. Matte black.",
+     "img": "",
+     "url": "https://www.meta.com/ai-glasses/ray-ban-meta-wayfarer-matte-black-clear-gen-2/",
+     "price": "$379",
+     "check": false,
+     "muse": "Ray-Ban Meta Wayfarer Gen 2"
+    },
+    {
+     "brand": "Insta360",
+     "name": "Luna Ultra",
+     "note": "",
+     "img": "",
+     "url": "https://www.bestbuy.com/product/insta360-luna-ultra-standard-bundle-cosmic-black/J39VLT4KK4/sku/6677233",
+     "price": "$769.99",
+     "check": false,
+     "muse": "Insta360 Luna Ultra"
     }
    ]
   }

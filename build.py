@@ -13,10 +13,10 @@ pre = '../' if TEST else ''
 gid = lambda x: re.sub('[^a-z0-9]+', '-', (x['brand'] + ' ' + x['name']).lower()).strip('-')[:80]
 e = lambda s: html.escape(s, quote=True)
 def num(p):
-    m = re.search(r'[\d,]+(?:\.\d+)?', p or '')
-    if not m or not re.match(r'^[$£]', p.strip()): return None
-    v = float(m.group().replace(',', ''))
-    return v * 1.27 if p.strip().startswith('£') else v
+    m = re.search(r'([$£])\s*([\d,]+(?:\.\d+)?)', p or '')
+    if not m: return None
+    v = float(m.group(2).replace(',', ''))
+    return v * 1.27 if m.group(1) == '£' else v
 def band(v):
     if v is None: return 'any'
     return 'low' if v < 50 else ('mid' if v <= 150 else 'high')
@@ -43,10 +43,17 @@ for s in D['sections']:
         else:
             price = f'<div class="price">{e(x["price"])}</div>'
         flag = '<span class="tag">CHECK PRICE</span>' if x.get('check') and x['price'] != 'Check site' else ''
-        cards.append(f'''<a class="card fade" data-id="{gid(x)}" data-band="{band(v)}" href="{e(x["url"])}" target="_blank" rel="noopener">
+        url = x.get('url') or ''
+        if url:
+            open_tag = f'<a class="card fade" data-id="{gid(x)}" data-band="{band(v)}" href="{e(url)}" target="_blank" rel="noopener">'
+            close_tag, go = '</a>', '<span class="buy">View</span>'
+        else:
+            open_tag = f'<div class="card fade nolink" data-id="{gid(x)}" data-band="{band(v)}">'
+            close_tag, go = '</div>', '<span class="buy soon">Link coming</span>'
+        cards.append(f'''{open_tag}
 <div class="imgbox">{pic}</div>
 <div class="body"><div class="brand">{e(x["brand"])}</div><div class="name">{e(x["name"])}{flag}</div>
-<div class="why">{e(x["note"])}</div><div class="row">{price}<span class="buy">View</span></div></div></a>''')
+<div class="why">{e(x["note"])}</div><div class="row">{price}{go}</div></div>{close_tag}''')
     body.append(f'<section id="{s["id"]}"><h2>{s["title"]} <span class="count">{len(items)}</span></h2><p class="note">{e(html.unescape(s["blurb"]))}</p><div class="grid">{"".join(cards)}</div></section>')
 
 import os
@@ -126,6 +133,8 @@ section.empty{{display:none}}
 .pcard .name{{font-size:14.5px}}
 .pcard .row{{justify-content:flex-start}}
 a.buy{{text-decoration:none}}
+.buy.soon{{background:#26262b;color:#a9a9b2}}
+.nolink{{cursor:default}}
 .addform{{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}}
 .addform input{{flex:1 1 180px;min-width:0;padding:9px 11px;border-radius:10px;border:1px solid #3a3a42;background:#121215;color:#f2f2f4;font:inherit;font-size:16px}}
 .addform .mark{{flex:1 1 140px;margin-top:0}}
