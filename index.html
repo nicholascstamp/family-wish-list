@@ -105,7 +105,7 @@ footer{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-heigh
 <button id="addme" class="mark addme" type="button">Create my list</button>
 <div id="people"></div>
 </section>
-<h2 id="nick-gifts" class="nick-gifts">Nick’s picks <span class="count">165</span></h2>
+<h2 id="nick-gifts" class="nick-gifts">Nick’s picks <span class="count" id="nick-count">165</span></h2><button type="button" class="ghost" id="edit-nick">Edit Nick’s picks</button><p id="nick-edit-status" class="note" role="status"></p><div id="nick-restore"></div>
 <div class="bar">
 <nav class="jump"><a href="#family" class="jump-my-list">My List</a><a href="#duo">iPhone Duo</a><a href="#mac">Mac &amp; iPad</a><a href="#watch">Watch, AirPods &amp; Charging</a><a href="#desk">Desk &amp; Gaming</a><a href="#ps5">PlayStation</a><a href="#home">Smart Home</a><a href="#sonos">Sonos</a><a href="#city">Man City — No Hats</a><a href="#nike">Everyday Wear — Nike White Crew</a><a href="#ovo">OVO — No Hats / Head Items</a><a href="#designer">Designer — Subtle Branding, No Hats/Tees/Wallets</a><a href="#scent">Fragrance — Team Picks</a><a href="#gym">Gym &amp; Recovery — Best of the Best</a><a href="#tesla">Tesla Model S (2016 90D)</a><a href="#tech">Tech Gifts — Biggest, Low to High</a><a href="#family">Family lists</a></nav>
 <div class="filters"><span>Price</span><button class="on" data-f="all">All</button><button data-f="low">Under $50</button><button data-f="mid">$50 to $150</button><button data-f="high">Over $150</button></div>
@@ -614,7 +614,7 @@ footer{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-heigh
 document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
  document.querySelectorAll('.filters button').forEach(x=>x.classList.toggle('on',x===b));
  const f=b.dataset.f;
- document.querySelectorAll('.card:not(.pcard)').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.band!==f));
+ document.querySelectorAll('.card:not(.pcard)').forEach(c=>c.classList.toggle('hide',c.dataset.nickHidden==='1'||(f!=='all'&&c.dataset.band!==f)));
  document.querySelectorAll('section:not(#family)').forEach(s=>s.classList.toggle('empty',!s.querySelector('.card:not(.hide)')));
 });
 (function(){
@@ -787,7 +787,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
     if (l.status && l.status!=='verified') body.appendChild(el('p','gift-status',l.status==='needs-details'?'Needs more details':'Product details pending'));
     var row = el('div', 'row');
     if (l.status==='verified' && /^https:\/\//.test(l.url)) { var a = el('a', 'buy', 'View product'); a.href = l.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; row.appendChild(a); }
-    if (pins[p.name]) { var x = el('button', 'ghost remove-gift', 'Remove'); x.type = 'button'; x.setAttribute('aria-label','Remove '+l.title); x.onclick = function(){
+    if (own && pins[p.name]) { var x = el('button', 'ghost remove-gift', 'Remove'); x.type = 'button'; x.setAttribute('aria-label','Remove '+l.title); x.onclick = function(){
       if (!confirm('Remove “' + l.title + '” from your list?')) return;
       x.disabled=true;
       api('dellink', { name: p.name, pin: pins[p.name], id: l.id }).then(function(r){ if (!r.ok) {x.disabled=false;return alert(errText(r));} if (r.people) renderPeople(r.people, true); paint(lastTaken); goToList(p.name); }).catch(function(){x.disabled=false;alert(errText());});
@@ -862,7 +862,63 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
   document.getElementById('family').scrollIntoView({block:'start'});add.focus({preventScroll:true});
  });});
 
- function load(){ var started = writeEpoch; api('list').then(function(r){ if (!r || started !== writeEpoch) return; if (r.people) renderPeople(r.people); if (r.taken) paint(r.taken); }).catch(function(){}); }
+ var nickKey='', nickHidden=[];
+ var nickEdit=document.getElementById('edit-nick'), nickStatus=document.getElementById('nick-edit-status'), nickRestore=document.getElementById('nick-restore');
+ var nickCards=Array.from(document.querySelectorAll('.card[data-id]:not(.pcard)'));
+ function refreshNick(hidden){
+  nickHidden=Array.isArray(hidden)?hidden:nickHidden;
+  var filter=document.querySelector('.filters button.on');
+  var band=filter ? filter.dataset.f : 'all';
+  nickRestore.replaceChildren();
+  var restoreWasOpen=nickRestore.dataset.open==='1';
+  var removed=el('details'), summary=el('summary','','Removed items');
+  removed.open=restoreWasOpen;removed.ontoggle=function(){nickRestore.dataset.open=removed.open?'1':'0';};removed.appendChild(summary);
+  nickCards.forEach(function(card){
+   var id=card.dataset.id, off=nickHidden.indexOf(id)>=0;
+   var title=card.querySelector('.name').textContent.trim();
+   card.dataset.nickHidden=off?'1':'0';
+   card.classList.toggle('hide',off||(band!=='all'&&card.dataset.band!==band));
+   var button=card.querySelector('.nick-remove');
+   if (nickKey && !button){
+    button=el('button','ghost nick-remove','Remove');button.type='button';
+    button.setAttribute('aria-label','Remove '+title);
+    button.onclick=function(e){e.preventDefault();e.stopPropagation();if(confirm('Remove “'+title+'” from Nick’s picks for everyone?')) nickWrite('nickhide',id,button);};
+    card.querySelector('.body').appendChild(button);
+   } else if(!nickKey && button) button.remove();
+   if(nickKey && off){
+    var restore=el('button','ghost','Restore '+title);restore.type='button';
+    restore.onclick=function(){nickWrite('nickrestore',id,restore);};removed.appendChild(restore);
+   }
+  });
+  if(nickKey && nickHidden.length) nickRestore.appendChild(removed);
+  document.getElementById('nick-count').textContent=nickCards.length-nickHidden.length;
+  var browse=document.querySelector('.family-shortcuts a[href="#nick-gifts"]');
+  if(browse)browse.textContent='Browse Nick’s '+(nickCards.length-nickHidden.length)+' ideas';
+  document.querySelectorAll('section:not(#family)').forEach(function(s){
+    s.classList.toggle('empty',!s.querySelector('.card:not(.hide)'));
+    var count=s.querySelector('h2 .count');if(count)count.textContent=s.querySelectorAll('.card[data-nick-hidden="0"]').length;
+  });
+  nickEdit.textContent=nickKey?'Done editing':'Edit Nick’s picks';
+ }
+ function nickWrite(action,id,button){
+  nickEdit.disabled=true;button.disabled=true;nickStatus.textContent='Saving…';
+  api(action,{item:id,key:nickKey}).then(function(r){
+   if(!r.ok)throw Error();
+   refreshNick(r.hidden);
+   nickStatus.textContent=action==='nickhide'?'Removed for everyone. You can restore it from Removed items.':'Restored for everyone.';
+  }).catch(function(){nickStatus.textContent='That didn’t save. Try again.';}).finally(function(){nickEdit.disabled=false;button.disabled=false;});
+ }
+ nickEdit.onclick=function(){
+  if(nickKey){nickKey='';nickStatus.textContent='';refreshNick();return;}
+  var key=(prompt('Enter your Nick’s picks edit code')||'').trim();
+  if(!key)return;
+  nickEdit.disabled=true;
+  api('nickverify',{key:key}).then(function(r){
+   if(!r.ok){nickStatus.textContent='That edit code didn’t match.';return;}
+   nickKey=key;refreshNick(r.hidden);nickStatus.textContent='Tap Remove on any of your picks.';
+  }).catch(function(){nickStatus.textContent='Couldn’t unlock editing. Try again.';}).finally(function(){nickEdit.disabled=false;});
+ };
+ function load(){ var started = writeEpoch; api('list').then(function(r){ if (!r || started !== writeEpoch) return; if (r.people) renderPeople(r.people); if (r.hidden && JSON.stringify(r.hidden)!==JSON.stringify(nickHidden)) refreshNick(r.hidden); if (r.taken) paint(r.taken); }).catch(function(){}); }
  load();
  document.addEventListener('visibilitychange', function(){ if (!document.hidden) load(); });
  if (URL_) setInterval(function(){ if (!document.hidden) load(); }, 30000);
