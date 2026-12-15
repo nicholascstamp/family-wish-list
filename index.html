@@ -85,6 +85,9 @@ footer{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-heigh
 
 .family-shortcuts{display:flex;flex-wrap:wrap;align-items:center;gap:9px;margin:16px 0 0}.family-shortcuts a,.jump-my-list{text-decoration:none}.my-list,.jump .jump-my-list{background:#f0b744;color:#14110b;border:1px solid #f0b744;border-radius:999px;padding:10px 17px;font-weight:800}.family-shortcuts .ghost{min-height:40px;display:inline-flex;align-items:center}.nick-gifts{margin:34px 0 12px}.phead .ghost,.pcard .ghost{min-height:40px}.person{scroll-margin-top:125px}.addform{padding:12px;border:1px solid #33333b;border-radius:14px;margin:0 0 12px}.addform label{display:flex;align-items:stretch;flex-direction:column;flex:1 1 180px;gap:5px;font-size:13px;color:#ddd}.addform label input,.addform label textarea{flex:auto;width:100%;box-sizing:border-box}.addform textarea{min-height:55px;padding:9px 11px;border-radius:10px;border:1px solid #3a3a42;background:#121215;color:#f2f2f4;font:inherit;font-size:16px}.addform output{flex:1 1 100%;font-size:13px}.family-photo{width:100%;max-height:320px;object-fit:contain;background:#101014;margin-bottom:6px;border-radius:8px}.pcard .why{white-space:pre-line}.remove-gift{color:#ffb1ac;border-color:#693733}.person.mine .phead h3{color:#ffc65d}
 </style>
+<style>
+.addform{display:grid;gap:12px;max-width:560px}.addform h4{font-size:18px}.addform .note{margin:0}.addform details{color:#c6c6cf}.addform summary{cursor:pointer;padding:7px 0}.addform .mark{min-height:44px}.addform .photo-field{padding:8px;border:1px dashed #55545c;border-radius:9px}.addform .photo-field input{border:0;padding:5px 0}.gift-status{font-size:13px;color:#bdbece}.addform output:empty{display:none}
+</style>
 </head>
 <body>
 <div class="wrap">
@@ -97,8 +100,8 @@ footer{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-heigh
 </header>
 <section id="family">
 <h2>Family lists</h2>
-<p class="note">Tap <strong>My List</strong> to start or unlock your list with a PIN. Add a name, a few details, a product link, or a screenshot. Size, colour, and the shop help if you know them.</p>
-<p class="note">Anyone with the link can see lists and screenshots. Crop out private details before sharing. Use a first name, and keep your PIN private.</p>
+<p class="note"><strong>1.</strong> Make your list with your first name and a PIN. <strong>2.</strong> Type what you want, paste a link, or pick a screenshot from your photos. <strong>3.</strong> Tap <strong>Add gift</strong>. One is enough.</p>
+<p class="note">Anyone with the link can see the gift list. Screenshots are private review notes, not gift photos. Crop out private details before uploading. Keep your PIN private.</p>
 <button id="addme" class="mark addme" type="button">Create my list</button>
 <div id="people"></div>
 </section>
@@ -775,19 +778,15 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
     var c = el('div', 'card pcard'); c.dataset.id = l.id; c.dataset.owner = p.name;
     var body = el('div', 'body'), nm = el('div', 'name'); nm.appendChild(document.createTextNode(l.title));
     body.appendChild(nm);
-    if (l.description && l.description !== l.title) body.appendChild(el('p','why',l.description));
-    if (l.photo) {
-     var photoBtn=el('button','ghost','View screenshot'); photoBtn.type='button';
-     photoBtn.onclick=function(){
-      photoBtn.disabled=true;
-      api('photo',{id:l.id}).then(function(r){
-       if(!r.ok || !/^data:image\/jpeg;base64,\/9j\/[A-Za-z0-9+/]+={0,2}$/.test(r.photo))throw Error();
-       var thumb=el('img','family-photo');thumb.alt='Screenshot for '+l.title;thumb.src=r.photo;photoBtn.replaceWith(thumb);
-      }).catch(function(){photoBtn.disabled=false;photoBtn.textContent='Retry screenshot';});
-     };body.appendChild(photoBtn);
+    if (l.status==='verified' && /^https:\/\//.test(l.image||'')) {
+     var thumb=el('img','family-photo');thumb.alt=l.title;thumb.loading='lazy';thumb.referrerPolicy='no-referrer';thumb.src=l.image;
+     thumb.onerror=function(){thumb.remove();};body.insertBefore(thumb,nm);
     }
+    if (l.description && l.description !== l.title) body.appendChild(el('p','why',l.description));
+    if (l.price) body.appendChild(el('div','price',l.price));
+    if (l.status && l.status!=='verified') body.appendChild(el('p','gift-status',l.status==='needs-details'?'Needs more details':'Product details pending'));
     var row = el('div', 'row');
-    if (/^https:\/\//.test(l.url)) { var a = el('a', 'buy', 'View'); a.href = l.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; row.appendChild(a); }
+    if (l.status==='verified' && /^https:\/\//.test(l.url)) { var a = el('a', 'buy', 'View product'); a.href = l.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; row.appendChild(a); }
     if (pins[p.name]) { var x = el('button', 'ghost remove-gift', 'Remove'); x.type = 'button'; x.setAttribute('aria-label','Remove '+l.title); x.onclick = function(){
       if (!confirm('Remove “' + l.title + '” from your list?')) return;
       x.disabled=true;
@@ -798,14 +797,17 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
    wrap.appendChild(grid);
    if (pins[p.name]) {
     var f = el('form', 'addform');
-    var t = el('input'); t.placeholder = 'e.g. Black running belt'; t.maxLength = 80;
+    var t = el('input'); t.placeholder = 'e.g. Black running belt'; t.maxLength = 500;
     var desc = el('textarea'); desc.maxLength=300; desc.placeholder='Size, colour, shop, or what you liked';
-    var u = el('input'); u.placeholder = 'https://'; u.type = 'url'; u.inputMode = 'url'; u.maxLength=500;
     var photo = el('input'); photo.type='file'; photo.accept='image/*';
     var go = el('button', 'mark', 'Add gift'); go.type = 'submit';
     var state=el('output'); state.setAttribute('role','status');
-    function field(label,input){var l=el('label','',label);l.appendChild(input);f.appendChild(l);}
-    field('Name',t);field('Description',desc);field('Product link',u);field('Screenshot',photo);f.appendChild(go);f.appendChild(state);
+    function field(label,input,container,cls){var l=el('label',cls||'',label);l.appendChild(input);(container||f).appendChild(l);}
+    f.appendChild(el('h4','','Add a gift'));
+    field('Type a name or paste a link',t);
+    field('Or choose a screenshot from your photos',photo,f,'photo-field');
+    var more=el('details');more.appendChild(el('summary','','Add size, colour, or a note (optional)'));field('Extra details',desc,more);f.appendChild(more);
+    f.appendChild(go);f.appendChild(state);
     var pasted=null;
     f.oninput=function(){f.dataset.dirty='yes';};
     f.addEventListener('paste',function(ev){
@@ -815,10 +817,11 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
     photo.onchange=function(){pasted=null;state.textContent=photo.files.length?'Screenshot attached. Tap Add gift to save it.':'';};
     f.onsubmit = function(ev){ ev.preventDefault(); go.disabled = true;
      var file=photo.files[0]||pasted;
-     if(!t.value.trim()&&!desc.value.trim()&&!u.value.trim()&&!file){go.disabled=false;state.textContent='Add any one of the four fields to save a gift.';return;}
+     var idea=t.value.trim(), link=/^https?:\/\//i.test(idea)?idea.replace(/^http:/i,'https:'):'';
+     if(!idea&&!desc.value.trim()&&!file){go.disabled=false;state.textContent='Type what you want, paste a link, or choose a screenshot.';return;}
      state.textContent='Saving…';
      (file?compressPhoto(file):Promise.resolve('')).then(function(image){
-      return api('addlink', { name: p.name, pin: pins[p.name], title: t.value, description:desc.value, url: u.value.trim(), photo:image });
+      return api('addlink', { name: p.name, pin: pins[p.name], title: link?'':idea.slice(0,80), description:desc.value || (!link&&idea.length>80?idea.slice(0,300):''), url: link, photo:image });
      }).then(function(r){
       go.disabled = false; if (!r.ok) {state.textContent=errText(r);return;}
       renderPeople(r.people, true); paint(lastTaken); goToList(p.name);
