@@ -87,6 +87,13 @@ footer{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-heigh
 </style>
 <style>
 .addform{display:grid;gap:12px;max-width:560px}.addform h4{font-size:18px}.addform .note{margin:0}.addform details{color:#c6c6cf}.addform summary{cursor:pointer;padding:7px 0}.addform .mark{min-height:44px}.addform .photo-field{padding:8px;border:1px dashed #55545c;border-radius:9px}.addform .photo-field input{border:0;padding:5px 0}.gift-status{font-size:13px;color:#bdbece}.addform output:empty{display:none}
+#shop-login{min-height:44px;padding-inline:16px}
+.shop-dialog{width:min(420px,calc(100% - 32px));max-height:calc(100% - 32px);overflow:auto;margin:auto;padding:20px;border:1px solid #414147;border-radius:18px;background:#17171a;color:#f2f2f4}
+.shop-dialog::backdrop{background:rgba(0,0,0,.68)}
+.shop-dialog h2{margin:0 0 8px}.shop-dialog label{display:block;margin-top:12px;font-size:14px;font-weight:650}
+.shop-dialog input{display:block;width:100%;min-height:44px;margin-top:5px;padding:9px 11px;border:1px solid #565663;border-radius:10px;background:#0e0e10;color:#f2f2f4;font:inherit;font-size:16px}
+.shop-dialog .mark{min-height:44px;margin-top:12px}.shop-dialog .ghost{min-height:44px}
+.shop-dialog .shop-switch{display:flex;flex-wrap:wrap;gap:6px 8px;align-items:center;margin-top:8px}.shop-dialog #shop-error{margin:8px 0 0;color:#ffb1ac;font-size:14px}
 </style>
 </head>
 <body>
@@ -97,6 +104,17 @@ footer{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-heigh
 <div class="family-shortcuts"><a class="my-list" id="my-list" href="#family">My List</a><a class="ghost" href="#family">See family lists</a><a class="ghost" href="#nick-gifts">Browse Nick’s 165 ideas</a></div>
 <div class="sizes">Belt 85 cm (waist 29 to 30) · Shoes US 10 · Tops M (S in oversized brands)</div>
 <p class="note">Shopping? Sign in with your list PIN to see what’s taken on other people’s lists. Your own gifts stay a surprise.</p><button type="button" id="shop-login" class="ghost">Sign in to shop</button><p id="shop-status" class="note" role="status"></p>
+<dialog id="shop-dialog" class="shop-dialog" aria-labelledby="shop-title" aria-describedby="shop-help">
+ <form id="shop-form">
+  <h2 id="shop-title">Sign in to shop</h2>
+  <p class="note" id="shop-help">Use the same name and PIN as your wish list.</p>
+  <div class="shop-switch"><button type="button" class="ghost" id="shop-mode">First time? Create a PIN</button><button type="button" class="ghost" id="shop-cancel">Cancel</button></div>
+  <label for="shop-name">Your name</label><input id="shop-name" name="name" autocomplete="username" maxlength="30" required>
+  <label for="shop-pin" id="shop-pin-label">Your PIN or Nick edit code</label><input id="shop-pin" name="pin" type="password" autocomplete="current-password" maxlength="32" required>
+  <p id="shop-error" role="alert" hidden></p>
+  <button type="submit" class="mark" id="shop-submit">Sign in</button>
+ </form>
+</dialog>
 </header>
 <section id="family">
 <h2>Family lists</h2>
@@ -728,23 +746,74 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
    else {showShopper(null,[]);shopStatus.textContent='Please sign in again to see what’s taken.';}
   }).catch(function(){});
  }
+ var shopDialog=document.getElementById('shop-dialog'), shopForm=document.getElementById('shop-form'), shopName=document.getElementById('shop-name'), shopPin=document.getElementById('shop-pin');
+ var shopMode=document.getElementById('shop-mode'), shopCancel=document.getElementById('shop-cancel'), shopSubmit=document.getElementById('shop-submit'), shopError=document.getElementById('shop-error');
+ var creatingPin=false, shopBusy=false;
+ function shopMessage(message){
+  if(shopDialog.open){shopError.hidden=!message;shopError.textContent=message;}
+  else shopStatus.textContent=message;
+ }
+ function configureShop(create){
+  creatingPin=create;
+  document.getElementById('shop-title').textContent=create?'Create a shopping PIN':'Sign in to shop';
+  document.getElementById('shop-help').textContent=create?'Enter your name and choose 4–8 digits. No gift is required. Use this PIN again whenever you shop or edit your list.':'Use the same name and PIN as your wish list.';
+  document.getElementById('shop-pin-label').textContent=create?'Choose a 4–8 digit PIN':'Your PIN or Nick edit code';
+  shopMode.textContent=create?'Already have a PIN? Sign in':'First time? Create a PIN';
+  shopSubmit.textContent=create?'Create PIN and shop':'Sign in';
+  shopPin.value='';
+  shopPin.autocomplete=create?'new-password':'current-password';
+  shopPin.maxLength=create?8:32;
+  shopPin.inputMode=create?'numeric':'text';
+  if(create) shopPin.pattern='[0-9]{4,8}'; else shopPin.removeAttribute('pattern');
+  shopMessage('');
+ }
+ function lockShop(locked){
+  shopBusy=locked;
+  [shopName,shopPin,shopMode,shopCancel,shopSubmit].forEach(function(x){x.disabled=locked;});
+ }
  function signIn(v){
   var e=++shopperEpoch;
   shopButton.disabled=true;
-  api('shoplist',{viewer:v}).then(function(r){
-   if(shopperEpoch!==e)return;
-   if(!r.ok){shopStatus.textContent='That name and PIN or edit code didn’t match.';return;}
+  return api('shoplist',{viewer:v}).then(function(r){
+   if(shopperEpoch!==e)return false;
+   if(!r.ok){shopMessage(r.error==='locked'?errText(r):'That name and PIN or edit code didn’t match.');return false;}
    showShopper(v,r.taken);
-  }).catch(function(){if(shopperEpoch===e)shopStatus.textContent='Couldn’t sign in. Try again.';})
+   return true;
+  }).catch(function(){if(shopperEpoch===e)shopMessage('Couldn’t sign in. Try again.');return false;})
     .finally(function(){shopButton.disabled=false;});
  }
  shopButton.onclick=function(){
   if(shopper){showShopper(null,[]);return;}
-  var name=(prompt('Your name as it appears on your list',me())||'').trim().replace(/\s+/g,' ');
-  if(!name)return;
-  var pass=(prompt(/^nick(?: stamp)?$/i.test(name)?'Enter your Nick edit code or your list PIN':'Enter your list PIN')||'').trim();
-  if(!pass)return;
-  signIn(/^[a-f0-9]{32}$/.test(pass)?{name:name,key:pass}:{name:name,pin:pass});
+  shopName.value=me();
+  shopDialog.showModal();
+  configureShop(false);
+  (shopName.value ? shopPin : shopName).focus();
+ };
+ shopMode.onclick=function(){configureShop(!creatingPin);(shopName.value ? shopPin : shopName).focus();};
+ shopCancel.onclick=function(){shopDialog.close();};
+ shopDialog.addEventListener('cancel',function(e){if(shopBusy)e.preventDefault();});
+ shopDialog.addEventListener('close',function(){shopPin.value='';shopError.textContent='';shopError.hidden=true;shopButton.focus();});
+ shopForm.onsubmit=function(ev){
+  ev.preventDefault();
+  if(shopBusy)return;
+  var name=shopName.value.trim().replace(/\s+/g,' '), pass=shopPin.value.trim(), create=creatingPin;
+  if(!name||!pass){shopMessage('Enter your name and PIN.');return;}
+  lockShop(true);
+  shopMessage('');
+  var v=!create&&/^[a-f0-9]{32}$/.test(pass)?{name:name,key:pass}:{name:name,pin:pass};
+  var job=create?api('addperson',{name:name,pin:pass}).then(function(r){
+   if(!r.ok){
+    shopMessage(r.error==='exists'?'That name already has a PIN. Choose “Already have a PIN? Sign in.”':errText(r));
+    return false;
+   }
+   pins[name]=pass;remember(name);renderPeople(r.people,true);
+   configureShop(false);
+   shopPin.value=pass;
+   return signIn(v);
+  }):signIn(v);
+  job.then(function(ok){if(ok)shopDialog.close();})
+   .catch(function(){shopMessage('Couldn’t create your PIN. Try again.');})
+   .finally(function(){lockShop(false);if(shopDialog.open)shopPin.focus();});
  };
 
  /* ---------- everyone else's lists ---------- */
