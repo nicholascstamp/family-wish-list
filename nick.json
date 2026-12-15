@@ -1,6 +1,6 @@
 {
  "for": "Nick",
- "title": "Nick’s Wish List",
+ "title": "Family Wish List",
  "sizes": "Belt 85 cm (waist 29 to 30) · Shoes US 10 · Tops M (S in oversized brands)",
  "sections": [
   {
@@ -1637,16 +1637,6 @@
      "muse": "soundcore Sleep A30"
     },
     {
-     "brand": "Shokz",
-     "name": "OpenFit 2",
-     "note": "Open-ear, comfy all day.",
-     "img": "https://shokz.com/cdn/shop/files/openfit2-Black.webp?v=1735287107",
-     "url": "https://shokz.com/products/openfit-2",
-     "price": "$179.95",
-     "check": false,
-     "muse": "Shokz OpenFit 2"
-    },
-    {
      "brand": "Insta360",
      "name": "Flow 2 Pro gimbal",
      "note": "AI tracking follows me around.",
@@ -1675,16 +1665,6 @@
      "price": "$249",
      "check": false,
      "muse": "Ozlo Sleepbuds 2"
-    },
-    {
-     "brand": "Aqara",
-     "name": "Smart Lock U400",
-     "note": "",
-     "img": "https://us.aqara.com/cdn/shop/files/1767600360875_DA4-_-_-uwb.png?v=1767686807&width=800",
-     "url": "https://us.aqara.com/products/smart-lock-u400",
-     "price": "$269.99",
-     "check": false,
-     "muse": "Aqara Smart Lock U400"
     },
     {
      "brand": "Insta360",
