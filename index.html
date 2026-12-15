@@ -96,7 +96,7 @@ footer{margin-top:48px;text-align:center;color:#77777f;font-size:13px;line-heigh
 <p class="sub">One wish list for the whole family, all year. Save things you’d love as you spot them, so nobody has to ask what you want for birthdays, anniversaries, or Christmas.</p>
 <div class="family-shortcuts"><a class="my-list" id="my-list" href="#family">My List</a><a class="ghost" href="#family">See family lists</a><a class="ghost" href="#nick-gifts">Browse Nick’s 165 ideas</a></div>
 <div class="sizes">Belt 85 cm (waist 29 to 30) · Shoes US 10 · Tops M (S in oversized brands)</div>
-<p class="marknote">Buying something? Tap “Mark as bought” on it so nobody doubles up. Taken gifts turn grey for everyone.</p>
+<p class="note">Shopping? Sign in with your list PIN to see what’s taken on other people’s lists. Your own gifts stay a surprise.</p><button type="button" id="shop-login" class="ghost">Sign in to shop</button><p id="shop-status" class="note" role="status"></p>
 </header>
 <section id="family">
 <h2>Family lists</h2>
@@ -626,10 +626,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
 <script>
 (function(){
  var URL_ = "https://script.google.com/macros/s/AKfycbwMvViyRq6BpTHK4qZg93QxukVqcOXRDwrXE8a1kPGF5-dkGEJZpmWnZIlbDkEOQz-t_Q/exec", LS = window.localStorage, q = location.search;
- // Nick's own phone: open the page once with ?nick to hide marks there (?family shows them again)
- try { if (/[?&]nick\b/.test(q)) LS.setItem('gift:giftHideMarks','1'); if (/[?&]family\b/.test(q)) LS.removeItem('gift:giftHideMarks'); } catch(e) {}
- var HIDE = !!(LS && LS.getItem('gift:giftHideMarks'));
- if (!HIDE) document.body.classList.add('marks-on');
+ var shopper=null, shopperEpoch=0;
  function get(k, d){ try { return JSON.parse(LS.getItem(k) || d); } catch(e) { return JSON.parse(d); } }
  function put(k, v){ try { LS.setItem(k, JSON.stringify(v)); } catch(e) {} }
  function codes(){ return get('gift:giftCodes', '{}'); }
@@ -658,7 +655,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
  }
  var writeEpoch = 0;
  function api(action, p){
-  if (action !== 'list' && action !== 'photo') writeEpoch++;
+  if (action !== 'list' && action !== 'shoplist' && action !== 'photo') writeEpoch++;
   p = p || {};
   if (!URL_) return Promise.resolve(demo(action, p));
   var request = action === 'list' || action === 'photo'
@@ -669,8 +666,8 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
 
  /* ---------- bought marks ---------- */
  function wire(c){
-  if (HIDE || c.querySelector('.mark')) return;
-  var b = document.createElement('button'); b.className = 'mark'; b.type = 'button'; b.textContent = 'Mark as bought';
+  if (c.querySelector('.mark')) return;
+  var b = document.createElement('button'); b.className = 'mark'; b.type = 'button'; b.textContent = 'Mark as bought'; b.classList.add('hide');
   c.querySelector('.body').appendChild(b);
   b.addEventListener('click', function(ev){ ev.preventDefault(); ev.stopPropagation(); tap(c, b); });
  }
@@ -678,13 +675,13 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
  var lastTaken = [];
  function paint(taken){
   lastTaken = taken;
-  if (HIDE) return;
-  var mine = codes(), self = me().toLowerCase();
+  var mine = codes(), self = shopper ? shopper.name.toLowerCase() : '';
   Array.prototype.forEach.call(document.querySelectorAll('.card[data-id]'), function(c){
    var id = c.dataset.id, b = c.querySelector('.mark');
-   var own = c.dataset.owner && c.dataset.owner.toLowerCase() === self; // your own list: no spoilers
-   var t = !own && taken.indexOf(id) >= 0;
-   if (b) b.classList.toggle('hide', !!own);
+   var owner = (c.dataset.owner || 'Nick').toLowerCase();
+   var own = owner === self || (/^nick(?: stamp)?$/.test(owner) && /^nick(?: stamp)?$/.test(self));
+   var t = !!shopper && !own && taken.indexOf(id) >= 0;
+   if (b) b.classList.toggle('hide', !shopper || own);
    if (t && !c.classList.contains('taken')) { c.classList.add('pop'); setTimeout(function(){ c.classList.remove('pop'); }, 500); }
    c.classList.toggle('taken', t);
    if (!b) return;
@@ -694,25 +691,61 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
   });
  }
  function tap(c, b){
+  if (!shopper || b.classList.contains('hide')) return;
   var id = c.dataset.id, name = c.querySelector('.name').childNodes[0].textContent, mine = codes();
   if (b.dataset.state === 'mine') {
    if (!confirm('Undo your mark on “' + name + '”? Everyone will see it as open again.')) return;
    b.disabled = true;
-   api('undo', { item: id, code: mine[id] }).then(function(r){
+   api('undo', { item: id, code: mine[id], viewer: shopper }).then(function(r){
     if (r.ok) { delete mine[id]; saveCodes(mine); } else alert('That didn’t work. Try again in a moment.');
-    if (r.taken) paint(r.taken); else load();
+    loadMarks();
    }).catch(function(){ alert('That didn’t save. Check your connection and try again.'); load(); });
    return;
   }
-  if (!confirm('Mark “' + name + '” as bought? Everyone will see it’s taken, but not who took it. Only this phone can undo it.')) return;
+  if (!confirm('Mark “' + name + '” as bought? Other signed-in shoppers will see it’s taken, but the recipient won’t. Only this phone can undo it.')) return;
   var code = newCode(); b.disabled = true; b.textContent = 'Saving…';
-  api('mark', { item: id, code: code }).then(function(r){
+  api('mark', { item: id, code: code, viewer: shopper }).then(function(r){
    if (r.ok && r.mine) { mine[id] = code; saveCodes(mine); }
    else if (r.taken_already) alert('Someone just marked this one as bought, so it’s taken.');
    else alert('That didn’t save. Try again in a moment.');
-   if (r.taken) paint(r.taken); else load();
+   loadMarks();
   }).catch(function(){ alert('That didn’t save. Check your connection and try again.'); load(); });
  }
+
+ var shopButton=document.getElementById('shop-login'), shopStatus=document.getElementById('shop-status');
+ function showShopper(viewer,taken){
+  shopper=viewer;shopperEpoch++;paint(taken||[]);
+  document.body.classList.toggle('marks-on',!!viewer);
+  shopButton.textContent=viewer?'Sign out of shopping':'Sign in to shop';
+  shopStatus.textContent=viewer?'Shopping as '+viewer.name+'. Your own gifts stay a surprise.':'';
+ }
+ function loadMarks(){
+  if(!shopper){paint([]);return;}
+  var v=shopper, e=shopperEpoch, w=writeEpoch;
+  api('shoplist',{viewer:v}).then(function(r){
+   if(shopperEpoch!==e || writeEpoch!==w)return;
+   if(r.ok)paint(r.taken||[]);
+   else {showShopper(null,[]);shopStatus.textContent='Please sign in again to see what’s taken.';}
+  }).catch(function(){});
+ }
+ function signIn(v){
+  var e=++shopperEpoch;
+  shopButton.disabled=true;
+  api('shoplist',{viewer:v}).then(function(r){
+   if(shopperEpoch!==e)return;
+   if(!r.ok){shopStatus.textContent='That name and PIN or edit code didn’t match.';return;}
+   showShopper(v,r.taken);
+  }).catch(function(){if(shopperEpoch===e)shopStatus.textContent='Couldn’t sign in. Try again.';})
+    .finally(function(){shopButton.disabled=false;});
+ }
+ shopButton.onclick=function(){
+  if(shopper){showShopper(null,[]);return;}
+  var name=(prompt('Your name as it appears on your list',me())||'').trim().replace(/\s+/g,' ');
+  if(!name)return;
+  var pass=(prompt(/^nick(?: stamp)?$/i.test(name)?'Enter your Nick edit code or your list PIN':'Enter your list PIN')||'').trim();
+  if(!pass)return;
+  signIn(/^[a-f0-9]{32}$/.test(pass)?{name:name,key:pass}:{name:name,pin:pass});
+ };
 
  /* ---------- everyone else's lists ---------- */
  var box = document.getElementById('people'), lastPeople = '';
@@ -753,7 +786,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
   api('verifypin', { name: name, pin: pin }).then(function(r){
    if (!r.ok) return alert(errText(r));
    pins[name] = pin; remember(name);
-   renderPeople(r.people, true); goToList(name);
+   renderPeople(r.people, true); signIn({name:name,pin:pin}); goToList(name);
   }).catch(function(){ alert(errText()); });
  }
  function errText(r){
@@ -848,7 +881,7 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
   api('addperson', { name: name, pin: pin }).then(function(r){
    if (!r.ok) return alert(errText(r));
    pins[name] = pin; remember(name);
-   renderPeople(r.people, true); paint(lastTaken); goToList(name);
+   renderPeople(r.people, true); signIn({name:name,pin:pin}); goToList(name);
   }).catch(function(){ alert(errText()); });
  };
  document.querySelectorAll('#my-list,.jump-my-list').forEach(function(a){a.addEventListener('click',function(ev){
@@ -915,10 +948,10 @@ document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
   nickEdit.disabled=true;
   api('nickverify',{key:key}).then(function(r){
    if(!r.ok){nickStatus.textContent='That edit code didn’t match.';return;}
-   nickKey=key;refreshNick(r.hidden);nickStatus.textContent='Tap Remove on any of your picks.';
+   nickKey=key;signIn({name:'Nick',key:key});refreshNick(r.hidden);nickStatus.textContent='Tap Remove on any of your picks.';
   }).catch(function(){nickStatus.textContent='Couldn’t unlock editing. Try again.';}).finally(function(){nickEdit.disabled=false;});
  };
- function load(){ var started = writeEpoch; api('list').then(function(r){ if (!r || started !== writeEpoch) return; if (r.people) renderPeople(r.people); if (r.hidden && JSON.stringify(r.hidden)!==JSON.stringify(nickHidden)) refreshNick(r.hidden); if (r.taken) paint(r.taken); }).catch(function(){}); }
+ function load(){ var started = writeEpoch; api('list').then(function(r){ if (!r || started !== writeEpoch) return; if (r.people) renderPeople(r.people); if (r.hidden && JSON.stringify(r.hidden)!==JSON.stringify(nickHidden)) refreshNick(r.hidden); loadMarks(); }).catch(function(){}); }
  load();
  document.addEventListener('visibilitychange', function(){ if (!document.hidden) load(); });
  if (URL_) setInterval(function(){ if (!document.hidden) load(); }, 30000);
